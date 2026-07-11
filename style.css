@@ -1,0 +1,292 @@
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family:'Segoe UI',sans-serif;
+}
+
+/* ===========================
+   BODY
+=========================== */
+
+body{
+    background:linear-gradient(
+        135deg,
+        #0f172a,
+        #1e293b,
+        #312e81
+    );
+    color:white;
+    display:flex;
+}
+
+/* ===========================
+   MENÚ LATERAL
+=========================== */
+
+nav{
+    width:260px;
+    height:100vh;
+    position:fixed;
+    left:0;
+    top:0;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(15px);
+    padding:25px;
+    border-right:1px solid rgba(255,255,255,.2);
+    overflow-y:auto;
+}
+
+nav h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#38bdf8;
+}
+
+nav a{
+    display:block;
+    padding:14px;
+    margin:10px 0;
+    text-decoration:none;
+    color:white;
+    border-radius:12px;
+    transition:.3s;
+}
+
+nav a:hover{
+    background:#38bdf8;
+    transform:translateX(5px);
+}
+
+/* ===========================
+   CONTENIDO
+=========================== */
+
+main{
+    margin-left:260px;
+    width:calc(100% - 260px);
+    padding:40px 60px;
+}
+
+/* ===========================
+   PORTADA
+=========================== */
+
+.hero{
+    min-height:70vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:4rem;
+    background:linear-gradient(
+        90deg,
+        #38bdf8,
+        #22c55e,
+        #a855f7
+    );
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:1.2rem;
+    color:#e2e8f0;
+}
+
+.hero h3{
+    margin-top:20px;
+    padding:10px 25px;
+    background:#38bdf8;
+    border-radius:50px;
+}
+
+/* ===========================
+   TARJETAS
+=========================== */
+
+.card{
+    background:rgba(255,255,255,.1);
+    backdrop-filter:blur(15px);
+    padding:30px;
+    margin-bottom:40px;
+    border-radius:25px;
+    border:1px solid rgba(255,255,255,.2);
+    box-shadow:0 8px 32px rgba(0,0,0,.3);
+    transition:.4s;
+    width:100%;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h2{
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+.card h3{
+    margin-top:20px;
+    margin-bottom:10px;
+    color:#22c55e;
+}
+
+.card p{
+    line-height:1.8;
+    margin-bottom:15px;
+}
+
+.card ul{
+    margin-top:15px;
+    margin-left:25px;
+}
+
+.card li{
+    margin:10px 0;
+    line-height:1.6;
+}
+
+/* ===========================
+   ACTIVIDAD
+=========================== */
+
+.actividad{
+    background:linear-gradient(
+        135deg,
+        #16a34a,
+        #22c55e
+    );
+    padding:35px;
+    border-radius:25px;
+    box-shadow:0 8px 25px rgba(0,0,0,.3);
+    margin-bottom:40px;
+}
+
+.actividad h2{
+    margin-bottom:15px;
+}
+
+.actividad p{
+    line-height:1.8;
+}
+
+.respuesta{
+    background:white;
+    color:#166534;
+    padding:20px;
+    margin-top:20px;
+    border-radius:15px;
+    font-weight:bold;
+    line-height:1.8;
+}
+
+/* ===========================
+   TABLAS
+=========================== */
+
+.tabla{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+    border-radius:15px;
+    overflow:hidden;
+    background:rgba(255,255,255,.05);
+}
+
+.tabla th{
+    background:#38bdf8;
+    color:white;
+    padding:15px;
+    text-align:left;
+    font-weight:bold;
+}
+
+.tabla td{
+    padding:14px;
+    border-bottom:1px solid rgba(255,255,255,.15);
+}
+
+.tabla tr:hover{
+    background:rgba(255,255,255,.08);
+}
+
+/* ===========================
+   BLOQUES DE CÓDIGO
+=========================== */
+
+pre{
+    background:#0f172a;
+    color:#22c55e;
+    padding:20px;
+    border-radius:15px;
+    overflow-x:auto;
+    margin-top:20px;
+    margin-bottom:20px;
+    font-size:.95rem;
+    line-height:1.6;
+    border:1px solid rgba(255,255,255,.15);
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:900px){
+
+    body{
+        display:block;
+    }
+
+    nav{
+        width:100%;
+        height:auto;
+        position:relative;
+    }
+
+    main{
+        margin-left:0;
+        width:100%;
+        padding:20px;
+    }
+
+    .hero{
+        min-height:auto;
+        padding:50px 20px;
+    }
+
+    .hero h1{
+        font-size:2.5rem;
+    }
+
+    .hero h3{
+        font-size:1rem;
+        text-align:center;
+    }
+
+    .card,
+    .actividad{
+        padding:20px;
+    }
+
+    .tabla{
+        display:block;
+        overflow-x:auto;
+        white-space:nowrap;
+    }
+
+    pre{
+        font-size:.85rem;
+    }
+
+}

@@ -1,0 +1,6962 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pilares de la Arquitectura de Software</title>
+
+```
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+```
+
+</head>
+
+<body>
+
+<nav>
+
+```
+
+<h2>🎓 YAVIRAC</h2>
+
+<a href="#semana1">📚 Semana 1</a>
+
+<a href="#semana2">📚 Semana 2</a>
+
+<a href="#semana3">📚 Semana 3</a>
+
+<a href="#semana4">📚 Semana 4</a>
+
+<a href="#semana5">📚 Semana 5</a>
+
+<a href="#semana6">📚 Semana 6</a>
+
+<a href="#semana7">📚 Semana 7</a>
+
+<a href="#semana8">📚 Semana 8</a>
+
+<a href="#semana9">📚 Semana 9</a>
+
+</nav>
+
+<main>
+
+<section id="semana1" class="hero">
+```
+<h1>Pilares de la Arquitectura de Software</h1>
+
+<p>
+    Instituto Tecnológico Superior de Turismo y Patrimonio Yavirac
+</p>
+
+<h3>Yajanuha Grefa</h3>
+```
+
+</section>
+
+<section id="arquitectura" class="card">
+
+```
+<h2>¿Qué es la Arquitectura de Software?</h2>
+
+<p>
+    La arquitectura define las decisiones fundamentales que determinan
+    cómo funcionará un sistema. Establece la estructura, el comportamiento
+    y la calidad que tendrá una aplicación.
+</p>
+```
+
+</section>
+
+<section id="disponibilidad" class="card">
+
+```
+<h2>Disponibilidad</h2>
+
+<p>
+    Es la capacidad de un sistema para permanecer operativo y accesible
+    durante el mayor tiempo posible.
+</p>
+
+<ul>
+    <li>99% de disponibilidad.</li>
+    <li>Redundancia de servidores.</li>
+    <li>Balanceadores de carga.</li>
+</ul>
+```
+
+</section>
+
+<section id="escalabilidad" class="card">
+
+```
+<h2>Escalabilidad</h2>
+
+<p>
+    Permite soportar más usuarios y más carga sin afectar el rendimiento.
+</p>
+
+<ul>
+    <li>Vertical: más recursos.</li>
+    <li>Horizontal: más servidores.</li>
+    <li>Mejor desempeño.</li>
+</ul>
+```
+
+</section>
+
+<section id="resiliencia" class="card">
+
+```
+<h2>Resiliencia</h2>
+
+<p>
+    Capacidad del sistema para recuperarse de errores y seguir funcionando.
+</p>
+
+<ul>
+    <li>Retry.</li>
+    <li>Circuit Breaker.</li>
+    <li>Recuperación rápida.</li>
+</ul>
+```
+
+</section>
+
+<section id="fiabilidad" class="card">
+
+```
+<h2>Fiabilidad</h2>
+
+<p>
+    Garantiza que el sistema realice correctamente las tareas para las que fue diseñado.
+</p>
+
+<ul>
+    <li>Datos correctos.</li>
+    <li>Menos errores.</li>
+    <li>Mayor confianza.</li>
+</ul>
+```
+
+</section>
+
+<section id="tradeoff" class="card">
+
+```
+<h2>Trade-Off (Sacrificios)</h2>
+
+<p>
+    Mejorar una característica generalmente implica sacrificar otra.
+    El objetivo es encontrar un equilibrio adecuado.
+</p>
+
+<ul>
+    <li>Más seguridad = menos velocidad.</li>
+    <li>Más rendimiento = mayor costo.</li>
+    <li>Balance entre necesidades.</li>
+</ul>
+```
+
+</section>
+
+<section id="mtbf" class="card">
+
+```
+<h2>MTBF y MTTR</h2>
+
+<p>
+    Son métricas utilizadas para medir la confiabilidad y recuperación del sistema.
+</p>
+
+<ul>
+    <li>MTBF: tiempo entre fallos.</li>
+    <li>MTTR: tiempo de reparación.</li>
+    <li>Ayudan a mejorar el servicio.</li>
+</ul>
+```
+
+</section>
+
+<section id="durabilidad" class="card">
+
+```
+<h2>Durabilidad</h2>
+
+<p>
+    Garantiza que la información permanezca almacenada incluso ante fallos o apagones.
+</p>
+
+<ul>
+    <li>Protección de datos.</li>
+    <li>Persistencia.</li>
+    <li>Evita pérdidas críticas.</li>
+</ul>
+```
+
+</section>
+
+<section class="card">
+
+```
+<h2>Durabilidad Arquitectónica</h2>
+
+<p>
+    Permite que el software siga siendo útil y fácil de mantener durante muchos años.
+</p>
+
+<ul>
+    <li>Código sostenible.</li>
+    <li>Fácil actualización.</li>
+    <li>Menor costo futuro.</li>
+</ul>
+```
+
+</section>
+
+<section id="actividad" class="actividad">
+
+```
+<h2>Actividad: Cajero Automático</h2>
+
+<p>
+    ¿Qué es peor: que el cajero esté apagado o que entregue $20 pero descuente $200?
+</p>
+
+<div class="respuesta">
+
+    La baja fiabilidad es mucho más peligrosa porque destruye la confianza
+    del usuario y puede causar pérdidas económicas importantes.
+
+</div>
+```
+
+</section>
+
+<section class="card">
+
+```
+<h2>Ejercicio de Reflexión</h2>
+
+<p>
+    En una aplicación de mensajería, la resiliencia permite recuperarse de errores,
+    mientras que la durabilidad garantiza que los mensajes no se pierdan.
+</p>
+```
+
+</section>
+<!-- ====================== -->
+<!--      SEMANA 2         -->
+<!-- ====================== -->
+
+<!-- ====================== -->
+<!--      SEMANA 2         -->
+<!-- ====================== -->
+
+<section id="semana2" class="hero">
+
+<h1>Semana 2</h1>
+
+<p>
+Documentación y Diseño Arquitectónico
+</p>
+
+<h3>ADRs · Comunicación · Decisiones Arquitectónicas</h3>
+
+</section>
+
+<section class="card">
+
+<h2>📖 Documentación como Herramienta de Comunicación</h2>
+
+<p>
+La documentación permite compartir conocimiento entre todos los miembros del proyecto.
+Ayuda a comprender decisiones, restricciones, riesgos y acuerdos establecidos durante el desarrollo.
+</p>
+
+<h3>¿Qué comunica?</h3>
+
+<ul>
+<li>Decisiones de diseño tomadas.</li>
+<li>Restricciones técnicas y del negocio.</li>
+<li>Interfaces y dependencias.</li>
+<li>Suposiciones y riesgos.</li>
+<li>Expectativas entre equipos.</li>
+</ul>
+
+<h3>¿A quién va dirigida?</h3>
+
+<ul>
+<li>Desarrolladores.</li>
+<li>Arquitectos.</li>
+<li>QA y Testing.</li>
+<li>Product Owners.</li>
+<li>Futuros equipos.</li>
+</ul>
+
+</section>
+
+<section class="card">
+
+<h2>🏛️ Documentación para Justificar Decisiones Arquitectónicas</h2>
+
+<p>
+Cuando el equipo cambia, muchas veces se pierde el contexto de las decisiones.
+La documentación conserva el conocimiento y permite entender por qué se eligió una tecnología o patrón específico.
+</p>
+
+<ul>
+<li><strong>Qué:</strong> Describe la decisión tomada.</li>
+<li><strong>Por qué:</strong> Explica las razones.</li>
+<li><strong>Consecuencias:</strong> Documenta trade-offs y compromisos.</li>
+</ul>
+
+</section>
+
+<section class="card">
+
+<h2>📑 Architecture Decision Records (ADR)</h2>
+
+<p>
+Los ADRs son documentos que registran las decisiones arquitectónicas importantes
+y explican el razonamiento detrás de ellas.
+</p>
+
+<ul>
+<li>Título.</li>
+<li>Estado.</li>
+<li>Contexto.</li>
+<li>Decisión.</li>
+<li>Consecuencias.</li>
+</ul>
+
+</section>
+
+<section class="card">
+
+<h2>📝 Plantilla Estándar de un ADR</h2>
+
+<p><strong>ADR-001:</strong> Arquitectura de microservicios para pagos.</p>
+
+<ul>
+<li><strong>Estado:</strong> Aceptado.</li>
+<li><strong>Contexto:</strong> Escalabilidad independiente.</li>
+<li><strong>Decisión:</strong> Crear microservicio propio.</li>
+<li><strong>Alternativas:</strong> Monolito modular.</li>
+<li><strong>Consecuencias:</strong> Escalado independiente pero más complejidad.</li>
+</ul>
+
+</section>
+
+<section class="actividad">
+
+<h2>✅ Ejercicio Resuelto 1</h2>
+
+<p><strong>Pregunta:</strong> Uso de JWT para autenticación stateless.</p>
+
+<p><strong>Respuesta:</strong></p>
+
+<ul>
+<li>Estado: Aceptado.</li>
+<li>Contexto: La API debe escalar horizontalmente.</li>
+<li>Decisión: Utilizar JWT firmados.</li>
+<li>Ventaja: Escalabilidad horizontal.</li>
+<li>Ventaja: Arquitectura stateless.</li>
+<li>Desventaja: Difícil revocación de tokens.</li>
+<li>Desventaja: Payload visible en Base64.</li>
+</ul>
+
+</section>
+
+```html
+<section class="actividad">
+
+<h2>📝 EJERCICIO PROPUESTO 1 — REDACCIÓN DE ADR</h2>
+
+<h3>📌 Enunciado</h3>
+
+<p>
+Eres arquitecto de software en una startup de e-commerce.
+El equipo debe decidir si usar una arquitectura basada en eventos
+(Kafka/RabbitMQ) o llamadas REST síncronas para comunicar el servicio
+de órdenes con el servicio de inventario.
+</p>
+
+<p>
+La startup tiene 3 desarrolladores, bajo presupuesto y necesita salir
+a producción en 2 meses.
+</p>
+
+<p><strong>Tareas:</strong></p>
+
+<ul>
+<li>a) Identifica las fuerzas que influyen en esta decisión.</li>
+<li>b) Elige una de las dos opciones y justifica tu elección.</li>
+<li>c) Documenta la decisión completa en formato ADR.</li>
+<li>d) Indica al menos 2 consecuencias positivas y 2 negativas.</li>
+<li>e) Señala cuándo este ADR debería revisarse.</li>
+</ul>
+
+<hr>
+
+<h3>✅ Solución</h3>
+
+<h4>a) Fuerzas que influyen</h4>
+
+<ul>
+<li>Presupuesto limitado.</li>
+<li>Equipo pequeño de 3 desarrolladores.</li>
+<li>Tiempo de entrega de 2 meses.</li>
+<li>Necesidad de simplicidad en la arquitectura.</li>
+<li>Facilidad de mantenimiento.</li>
+</ul>
+
+<h4>b) Opción elegida</h4>
+
+<p>
+Se selecciona la comunicación REST síncrona porque es más sencilla de implementar,
+requiere menos infraestructura y permite desarrollar el sistema rápidamente.
+</p>
+
+<h4>c) ADR Completo</h4>
+
+<p><strong>Título:</strong> ADR-003 Comunicación REST entre Órdenes e Inventario</p>
+
+<p><strong>Estado:</strong> Aceptado</p>
+
+<p><strong>Contexto:</strong></p>
+
+<p>
+La startup posee recursos limitados, un equipo reducido y necesita
+lanzar el producto en un tiempo muy corto.
+</p>
+
+<p><strong>Decisión:</strong></p>
+
+<p>
+Implementar comunicación REST síncrona entre los servicios de órdenes
+e inventario.
+</p>
+
+<p><strong>Consecuencias:</strong></p>
+
+<ul>
+<li>✅ Desarrollo más rápido.</li>
+<li>✅ Menor complejidad operativa.</li>
+<li>⚠ Mayor acoplamiento entre servicios.</li>
+<li>⚠ Dependencia directa de disponibilidad.</li>
+</ul>
+
+<h4>e) Revisión futura</h4>
+
+<p>
+Este ADR deberá revisarse cuando el número de usuarios aumente
+considerablemente o cuando se requiera una arquitectura más escalable.
+</p>
+
+</section>
+
+
+<section class="actividad">
+
+<h2>📝 EJERCICIO PROPUESTO 2 — ANÁLISIS Y MEJORA DE ADR</h2>
+
+<h3>📌 Enunciado</h3>
+
+<p>
+Se entrega el siguiente ADR simplificado:
+</p>
+
+<p>
+Título: Usar React para el frontend<br>
+Estado: Aceptado<br>
+Contexto: El equipo sabe React.<br>
+Decisión: Usaremos React.<br>
+Consecuencias: Positivo: rápido de implementar.
+</p>
+
+<p><strong>Tareas:</strong></p>
+
+<ul>
+<li>a) Lista todos los problemas de calidad del ADR.</li>
+<li>b) Reescribe el ADR completo.</li>
+<li>c) Agrega alternativas consideradas.</li>
+<li>d) Evalúa si sirve para un PM no técnico.</li>
+</ul>
+
+<hr>
+
+<h3>✅ Solución</h3>
+
+<h4>a) Problemas identificados</h4>
+
+<ul>
+<li>Falta contexto detallado.</li>
+<li>No explica por qué se eligió React.</li>
+<li>No existen alternativas evaluadas.</li>
+<li>No hay consecuencias negativas.</li>
+<li>La justificación es insuficiente.</li>
+<li>No describe restricciones del proyecto.</li>
+</ul>
+
+<h4>b) ADR Mejorado</h4>
+
+<p><strong>Título:</strong> Uso de React para el Frontend Web</p>
+
+<p><strong>Estado:</strong> Aceptado</p>
+
+<p><strong>Contexto:</strong></p>
+
+<p>
+El equipo posee experiencia previa en React y necesita desarrollar
+una interfaz moderna en un plazo corto.
+</p>
+
+<p><strong>Decisión:</strong></p>
+
+<p>
+Utilizar React como framework principal para la construcción
+del frontend.
+</p>
+
+<p><strong>Alternativas Consideradas:</strong></p>
+
+<ul>
+<li>Angular → Mayor curva de aprendizaje.</li>
+<li>Vue.js → Menor experiencia del equipo.</li>
+</ul>
+
+<p><strong>Consecuencias Positivas:</strong></p>
+
+<ul>
+<li>Desarrollo rápido.</li>
+<li>Amplia comunidad.</li>
+<li>Gran cantidad de recursos y documentación.</li>
+</ul>
+
+<p><strong>Consecuencias Negativas:</strong></p>
+
+<ul>
+<li>Dependencia de librerías externas.</li>
+<li>Actualizaciones frecuentes.</li>
+</ul>
+
+<h4>d) Evaluación</h4>
+
+<p>
+Sí sirve para un Product Manager porque explica claramente
+las razones, ventajas y consecuencias de la decisión tomada.
+</p>
+
+</section>
+
+
+<section class="actividad">
+
+<h2>📝 EJERCICIO PROPUESTO 3 — CASO DE ESTUDIO: MIGRATE OR STAY?</h2>
+
+<h3>📌 Enunciado</h3>
+
+<p>
+TechBank posee un sistema monolítico Java de 15 años.
+El CTO propone migrar a microservicios.
+Sin embargo, no existe documentación sobre las razones
+que llevaron a elegir originalmente la arquitectura monolítica.
+</p>
+
+<p><strong>Tareas:</strong></p>
+
+<ul>
+<li>a) Consecuencias de no tener ADRs históricos.</li>
+<li>b) Proponer ADR original.</li>
+<li>c) Crear ADR de migración.</li>
+<li>d) Diseñar proceso de adopción de ADRs.</li>
+</ul>
+
+<hr>
+
+<h3>✅ Solución</h3>
+
+<h4>a) Consecuencias</h4>
+
+<ul>
+<li>Se pierde el contexto original.</li>
+<li>Mayor riesgo durante la migración.</li>
+<li>Dificultad para justificar decisiones técnicas.</li>
+<li>Posibilidad de repetir errores del pasado.</li>
+</ul>
+
+<h4>b) ADR Original Reconstruido</h4>
+
+<p><strong>Título:</strong> Uso de Arquitectura Monolítica</p>
+
+<p><strong>Estado:</strong> Histórico</p>
+
+<p><strong>Contexto:</strong></p>
+
+<p>
+En el momento de desarrollo existían pocos usuarios,
+infraestructura limitada y necesidad de simplificar
+la implementación.
+</p>
+
+<p><strong>Decisión:</strong></p>
+
+<p>
+Construir la aplicación como un único sistema monolítico.
+</p>
+
+<p><strong>Consecuencias:</strong></p>
+
+<ul>
+<li>Desarrollo más simple.</li>
+<li>Menor complejidad operativa.</li>
+</ul>
+
+<h4>c) Nuevo ADR de Migración</h4>
+
+<p><strong>Título:</strong> Migración a Microservicios</p>
+
+<p><strong>Estado:</strong> Propuesto</p>
+
+<p><strong>Contexto:</strong></p>
+
+<p>
+El crecimiento del negocio exige mayor escalabilidad
+y despliegues independientes.
+</p>
+
+<p><strong>Decisión:</strong></p>
+
+<p>
+Migrar progresivamente los módulos críticos a microservicios.
+</p>
+
+<p><strong>Consecuencias:</strong></p>
+
+<ul>
+<li>Mayor escalabilidad.</li>
+<li>Despliegues independientes.</li>
+<li>Incremento de complejidad operacional.</li>
+</ul>
+
+<h4>d) Proceso de adopción de ADRs</h4>
+
+<ol>
+<li>El arquitecto redacta el ADR.</li>
+<li>El CTO revisa y aprueba.</li>
+<li>Los ADRs se almacenan en GitHub y se revisan cada 6 meses.</li>
+</ol>
+
+</section>
+
+
+<section class="actividad">
+
+<h2>📝 EJERCICIO PROPUESTO 4 — CADENA DE ADRs</h2>
+
+<h3>📌 Enunciado</h3>
+
+<p>
+Desarrollar una cadena de ADRs para un sistema de streaming de video.
+Cada decisión debe relacionarse con las anteriores.
+</p>
+
+<ul>
+<li>ADR-001: Almacenamiento de videos.</li>
+<li>ADR-002: Protocolo de streaming.</li>
+<li>ADR-003: Estrategia de caché.</li>
+<li>ADR-004: Manejo de usuarios concurrentes.</li>
+</ul>
+
+<hr>
+
+<h3>✅ Solución</h3>
+
+<h4>ADR-001: Almacenamiento de Videos</h4>
+
+<p><strong>Decisión:</strong> Amazon S3</p>
+
+<p>
+Se selecciona Amazon S3 debido a su alta disponibilidad,
+escalabilidad y bajo costo de mantenimiento.
+</p>
+
+<h4>ADR-002: Protocolo de Streaming</h4>
+
+<p><strong>Decisión:</strong> HLS</p>
+
+<p>
+Basándose en ADR-001, se selecciona HLS por su amplia compatibilidad
+con navegadores y dispositivos modernos.
+</p>
+
+<h4>ADR-003: Estrategia de Caché</h4>
+
+<p><strong>Decisión:</strong> CDN Edge</p>
+
+<p>
+Se implementa CDN Edge para reducir latencia y mejorar
+el rendimiento de la distribución de contenido.
+</p>
+
+<h4>ADR-004: Usuarios Concurrentes</h4>
+
+<p><strong>Decisión:</strong> WebSockets</p>
+
+<p>
+Se utilizan WebSockets para proporcionar comunicación
+en tiempo real y una mejor experiencia de usuario.
+</p>
+
+<p><strong>Beneficios:</strong></p>
+
+<ul>
+<li>Actualizaciones instantáneas.</li>
+<li>Menor consumo de ancho de banda.</li>
+<li>Mejor interacción con los usuarios.</li>
+</ul>
+
+<h4>Conclusión</h4>
+
+<p>
+La cadena de ADRs demuestra cómo cada decisión arquitectónica
+afecta a las siguientes y permite mantener coherencia en el sistema.
+</p>
+
+</section>
+```
+<!-- ====================== -->
+<!--      SEMANA 3         -->
+<!-- ====================== -->
+
+<section id="semana3" class="hero">
+
+    <h1>Semana 3</h1>
+
+    <p>
+        Estilos Arquitectónicos I
+    </p>
+
+    <h3>Arquitectura en Capas · Microkernel · Blackboard</h3>
+
+</section>
+
+<section class="card">
+
+    <h2>🏗️ Arquitectura en Capas (N-Tier)</h2>
+
+    <p>
+        Divide la aplicación en diferentes capas con responsabilidades
+        específicas. Cada capa interactúa únicamente con las capas
+        adyacentes.
+    </p>
+
+    <ul>
+        <li>Capa de Presentación.</li>
+        <li>Capa de Negocio.</li>
+        <li>Capa de Datos.</li>
+        <li>Mayor organización del sistema.</li>
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>📌 Ventajas de Arquitectura en Capas</h2>
+
+    <ul>
+        <li>Fácil mantenimiento.</li>
+        <li>Separación de responsabilidades.</li>
+        <li>Facilita pruebas.</li>
+        <li>Mayor reutilización de código.</li>
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>⚠️ Desventajas de Arquitectura en Capas</h2>
+
+    <ul>
+        <li>Mayor complejidad cuando el sistema crece.</li>
+        <li>Puede afectar el rendimiento.</li>
+        <li>Dependencia entre capas.</li>
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>🔌 Arquitectura Microkernel</h2>
+
+    <p>
+        Se basa en un núcleo principal que contiene las funciones
+        esenciales y módulos adicionales llamados plugins.
+    </p>
+
+    <ul>
+        <li>Núcleo pequeño.</li>
+        <li>Extensible mediante plugins.</li>
+        <li>Alta flexibilidad.</li>
+        <li>Actualizaciones independientes.</li>
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>🎯 Ventajas del Microkernel</h2>
+
+    <ul>
+        <li>Facilidad para agregar funcionalidades.</li>
+        <li>Escalabilidad modular.</li>
+        <li>Mantenimiento simplificado.</li>
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>⚠️ Desventajas del Microkernel</h2>
+
+    <ul>
+        <li>Mayor complejidad inicial.</li>
+        <li>Comunicación entre módulos.</li>
+        <li>Posible impacto en rendimiento.</li>
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>🧠 Patrón Blackboard</h2>
+
+    <p>
+        Diferentes componentes especializados colaboran compartiendo
+        información en una estructura común llamada Blackboard.
+    </p>
+
+    <ul>
+        <li>Conocimiento compartido.</li>
+        <li>Resolución colaborativa de problemas.</li>
+        <li>Frecuente en Inteligencia Artificial.</li>
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>📊 Comparación de Estilos Arquitectónicos</h2>
+
+    <ul>
+        <li><strong>Capas:</strong> Organización y mantenimiento.</li>
+        <li><strong>Microkernel:</strong> Extensibilidad.</li>
+        <li><strong>Blackboard:</strong> Resolución colaborativa.</li>
+    </ul>
+
+</section>
+
+<section class="actividad">
+
+    <h2>📝 Actividad</h2>
+
+    <p>
+        Analizar qué estilo arquitectónico sería más adecuado para
+        un sistema de notificaciones empresariales.
+    </p>
+
+    <div class="respuesta">
+        La elección dependerá de la escalabilidad, flexibilidad
+        y facilidad de mantenimiento requerida por el sistema.
+    </div>
+
+</section>
+<!-- ====================== -->
+<!--      SEMANA 4         -->
+<!-- ====================== -->
+
+<section id="semana4" class="hero">
+
+    <h1>Semana 4</h1>
+
+    <p>
+        Arquitecturas Distribuidas y Observabilidad
+    </p>
+
+    <h3>Microservicios · Observabilidad · Datos Distribuidos</h3>
+
+</section>
+
+<section class="card">
+
+    <h2>🚀 El Cambio de Paradigma</h2>
+
+    <p>
+        La arquitectura moderna evoluciona desde sistemas monolíticos
+        hacia sistemas distribuidos compuestos por múltiples servicios
+        independientes que colaboran entre sí.
+    </p>
+
+</section>
+
+<section class="card">
+
+    <h2>🧩 Anatomía de los Microservicios</h2>
+
+    <ul>
+        <li><strong>Descomposición Funcional:</strong> cada servicio se enfoca en un dominio específico.</li>
+        <li><strong>Despliegue Independiente:</strong> cada componente puede actualizarse sin afectar a los demás.</li>
+        <li>Mayor flexibilidad y escalabilidad.</li>
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>🔄 Gestión de Datos: Saga vs 2PC</h2>
+
+    <ul>
+        <li><strong>2PC:</strong> consistencia fuerte y transacciones atómicas.</li>
+        <li><strong>Saga:</strong> consistencia eventual mediante eventos.</li>
+        <li><strong>2PC:</strong> menor escalabilidad.</li>
+        <li><strong>Saga:</strong> mejor adaptación a microservicios.</li>
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>👀 El Concepto de Observabilidad</h2>
+
+    <p>
+        La observabilidad permite comprender el estado interno
+        de un sistema distribuido mediante los datos que genera.
+    </p>
+
+    <ul>
+        <li>Detección de problemas.</li>
+        <li>Aislamiento de errores.</li>
+        <li>Diagnóstico de fallos.</li>
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>🏛️ Los Tres Pilares de O11y</h2>
+
+    <ul>
+        <li><strong>Logs:</strong> registro de eventos.</li>
+        <li><strong>Métricas:</strong> medición del rendimiento.</li>
+        <li><strong>Trazas:</strong> seguimiento de solicitudes entre servicios.</li>
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>🛠️ Ecosistema Tecnológico</h2>
+
+    <ul>
+        <li>Prometheus para métricas.</li>
+        <li>Grafana para visualización.</li>
+        <li>Jaeger para trazabilidad distribuida.</li>
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>📨 Event Driven Architecture</h2>
+
+    <p>
+        Arquitectura basada en eventos donde los servicios
+        se comunican mediante mensajes asincrónicos.
+    </p>
+
+    <ul>
+        <li>Mayor desacoplamiento.</li>
+        <li>Escalabilidad mejorada.</li>
+        <li>Procesamiento de eventos en tiempo real.</li>
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>📈 Objetivos de Rendimiento</h2>
+
+    <ul>
+        <li>Disponibilidad de 99.9%.</li>
+        <li>Latencia P99 menor a 200 ms.</li>
+        <li>Monitoreo continuo del sistema.</li>
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>✅ Checklist de Datos Distribuidos</h2>
+
+    <ul>
+        <li>Database por servicio.</li>
+        <li>API Composition.</li>
+        <li>CQRS.</li>
+        <li>Idempotencia.</li>
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>🐍 Laboratorio: Python + Prometheus</h2>
+
+    <ul>
+        <li>Instrumentación de métricas.</li>
+        <li>Uso de Counter e Histogram.</li>
+        <li>Medición de tiempos de respuesta.</li>
+    </ul>
+
+</section>
+
+<section class="actividad">
+
+    <h2>📝 Actividad: Pedidos y Productos</h2>
+
+    <p>
+        Analizar y documentar un microservicio encargado
+        de la gestión de productos y pedidos.
+    </p>
+
+    <div class="respuesta">
+
+        El microservicio debe permitir registrar, consultar,
+        actualizar y eliminar productos y pedidos, garantizando
+        organización, escalabilidad y facilidad de mantenimiento.
+
+    </div>
+
+</section>
+
+<section class="card">
+
+    <h2>📖 Introducción</h2>
+
+    <p>
+        Los microservicios permiten dividir una aplicación en
+        componentes independientes. El microservicio de Pedidos
+        y Productos administra la información relacionada con
+        productos disponibles y pedidos realizados.
+    </p>
+
+</section>
+
+<section class="card">
+
+    <h2>🎯 Objetivo General</h2>
+
+    <p>
+        Desarrollar un microservicio que permita administrar
+        productos y registrar pedidos de manera eficiente.
+    </p>
+
+    <h3>Objetivos Específicos</h3>
+
+    <ul>
+        <li>Recopilar métricas de rendimiento.</li>
+        <li>Registrar eventos y errores.</li>
+        <li>Detectar fallos tempranamente.</li>
+        <li>Mejorar el monitoreo del sistema.</li>
+        <li>Facilitar decisiones técnicas.</li>
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>⚙️ Gestión de Productos</h2>
+
+    <ul>
+        <li>Registrar productos.</li>
+        <li>Consultar productos.</li>
+        <li>Actualizar información.</li>
+        <li>Eliminar productos.</li>
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>🛒 Gestión de Pedidos</h2>
+
+    <ul>
+        <li>Crear pedidos.</li>
+        <li>Consultar pedidos.</li>
+        <li>Actualizar estado.</li>
+        <li>Eliminar pedidos.</li>
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>💻 Tecnologías Utilizadas</h2>
+
+    <ul>
+        <li>Docker.</li>
+        <li>Base de Datos.</li>
+        <li>API REST.</li>
+        <li>GitHub.</li>
+        <li>GitHub Actions.</li>
+        <li>Prometheus.</li>
+        <li>Grafana.</li>
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>🌟 Beneficios</h2>
+
+    <ul>
+        <li>Organización de la información.</li>
+        <li>Escalabilidad.</li>
+        <li>Mantenimiento simplificado.</li>
+        <li>Control eficiente de productos y pedidos.</li>
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>📌 Conclusión</h2>
+
+    <p>
+        El microservicio de Pedidos y Productos permite administrar
+        eficientemente la información relacionada con pedidos y productos,
+        mejorando el funcionamiento del sistema y facilitando su monitoreo.
+    </p>
+
+</section>
+<!-- ====================== -->
+<!--      SEMANA 5         -->
+<!-- ====================== -->
+
+<section id="semana5" class="hero">
+
+    <h1>Semana 5</h1>
+
+    <p>
+        Estilos Arquitectónicos III
+    </p>
+
+    <h3>
+        Reactivos y Evolutivos · Eventos · CQRS
+    </h3>
+
+</section>
+
+<section class="card">
+
+    <h2>📨 Arquitectura Orientada a Eventos (EDA)</h2>
+
+    <p>
+        La Arquitectura Orientada a Eventos permite que los sistemas
+        reaccionen a cambios de estado en tiempo real mediante eventos.
+    </p>
+
+    <ul>
+        <li>Comunicación desacoplada.</li>
+        <li>Procesamiento asíncrono.</li>
+        <li>Escalabilidad elevada.</li>
+        <li>Respuesta en tiempo real.</li>
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>🔗 Componentes Clave de EDA</h2>
+
+    <p>
+        En lugar de realizar llamadas directas, los servicios intercambian
+        información mediante eventos.
+    </p>
+
+    <ul>
+        <li><strong>Productores:</strong> generan eventos.</li>
+        <li><strong>Canales:</strong> brokers como Kafka o RabbitMQ.</li>
+        <li><strong>Consumidores:</strong> reciben y procesan eventos.</li>
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>⚖️ Beneficios y Desafíos</h2>
+
+    <h3>Ventajas</h3>
+
+    <ul>
+        <li>Mayor desacoplamiento.</li>
+        <li>Escalabilidad masiva.</li>
+        <li>Procesamiento asíncrono.</li>
+    </ul>
+
+    <h3>Desafíos</h3>
+
+    <ul>
+        <li>Mayor complejidad.</li>
+        <li>Monitoreo más difícil.</li>
+        <li>Consistencia eventual.</li>
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>📊 Patrón CQRS</h2>
+
+    <p>
+        Command Query Responsibility Segregation separa las operaciones
+        de lectura y escritura en modelos independientes.
+    </p>
+
+    <ul>
+        <li>Commands → modifican datos.</li>
+        <li>Queries → consultan datos.</li>
+        <li>Optimización independiente.</li>
+        <li>Mejor rendimiento.</li>
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>🎯 Separación de Responsabilidades</h2>
+
+    <p>
+        CQRS divide claramente la lógica de lectura y escritura,
+        permitiendo escalar cada parte de forma independiente.
+    </p>
+
+    <ul>
+        <li>Modelo de escritura optimizado para cambios.</li>
+        <li>Modelo de lectura optimizado para consultas.</li>
+        <li>Menor acoplamiento.</li>
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>❓ ¿Por qué implementar CQRS?</h2>
+
+    <p>
+        En sistemas con gran cantidad de consultas y transacciones,
+        CQRS mejora el rendimiento al separar las operaciones críticas.
+    </p>
+
+    <ul>
+        <li>Escalabilidad independiente.</li>
+        <li>Mayor rendimiento.</li>
+        <li>Mejor organización del código.</li>
+        <li>Facilita arquitecturas distribuidas.</li>
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>🔄 Arquitectura Evolutiva</h2>
+
+    <p>
+        Una arquitectura evolutiva está diseñada para adaptarse
+        continuamente a cambios tecnológicos y necesidades del negocio.
+    </p>
+
+    <ul>
+        <li>Diseñada para el cambio constante.</li>
+        <li>Reduce riesgos de crecimiento.</li>
+        <li>Favorece la adaptabilidad.</li>
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>📈 Crecimiento Incremental</h2>
+
+    <p>
+        El sistema evoluciona mediante pequeñas mejoras continuas
+        en lugar de grandes cambios radicales.
+    </p>
+
+    <ul>
+        <li>Entregas frecuentes.</li>
+        <li>Menor riesgo.</li>
+        <li>Mejora continua.</li>
+        <li>Retroalimentación constante.</li>
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>📏 Fitness Functions</h2>
+
+    <p>
+        Son mecanismos automáticos que verifican si la arquitectura
+        sigue cumpliendo los objetivos definidos.
+    </p>
+
+    <ul>
+        <li>Validan calidad arquitectónica.</li>
+        <li>Detectan desviaciones.</li>
+        <li>Automatizan controles.</li>
+        <li>Favorecen la evolución segura.</li>
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>🐍 Laboratorio: Event Bus en Python</h2>
+
+    <p>
+        Implementación de un Event Bus utilizando Python para
+        simular la publicación y consumo de eventos.
+    </p>
+
+    <ul>
+        <li>Publicadores de eventos.</li>
+        <li>Suscriptores.</li>
+        <li>Procesamiento asíncrono.</li>
+        <li>Desacoplamiento de componentes.</li>
+    </ul>
+
+</section>
+
+<section class="actividad">
+
+    <h2>📝 Actividad</h2>
+
+    <p>
+        Analizar cómo CQRS y la Arquitectura Orientada a Eventos
+        pueden mejorar la escalabilidad de una plataforma de comercio electrónico.
+    </p>
+
+    <div class="respuesta">
+
+        CQRS permite separar consultas y transacciones,
+        mientras que EDA facilita la comunicación desacoplada
+        mediante eventos, mejorando el rendimiento y la escalabilidad.
+
+    </div>
+
+</section>
+<!-- ====================== -->
+<!-- EXAMEN PARCIAL 1 -->
+<!-- ====================== -->
+
+<section class="card">
+
+    <h2>📝 Examen Parcial 1</h2>
+
+    <p>
+        <strong>Arquitectura de Software</strong><br>
+        Respuestas correctas del Examen Parcial 1.
+    </p>
+
+</section>
+
+<section class="card">
+
+    <h2>📘 Bloque 1: Fundamentos, Atributos de Calidad y Modelo C4</h2>
+
+    <ol>
+        <li><strong>Respuesta:</strong> B</li>
+        <li><strong>Respuesta:</strong> B</li>
+        <li><strong>Respuesta:</strong> B</li>
+        <li><strong>Respuesta:</strong> B</li>
+        <li><strong>Respuesta:</strong> C</li>
+        <li><strong>Respuesta:</strong> B</li>
+        <li><strong>Respuesta:</strong> C</li>
+        <li><strong>Respuesta:</strong> B</li>
+        <li><strong>Respuesta:</strong> B</li>
+        <li><strong>Respuesta:</strong> B</li>
+        <li><strong>Respuesta:</strong> B</li>
+        <li><strong>Respuesta:</strong> B</li>
+    </ol>
+
+</section>
+
+<section class="card">
+
+    <h2>✅ Verdadero o Falso (Bloque 1)</h2>
+
+    <ol start="13">
+        <li>Falso</li>
+        <li>Verdadero</li>
+        <li>Verdadero</li>
+        <li>Falso</li>
+        <li>Verdadero</li>
+        <li>Falso</li>
+        <li>Falso</li>
+        <li>Verdadero</li>
+    </ol>
+
+</section>
+
+<section class="card">
+
+    <h2>🏛️ Bloque 2: Estilos Arquitectónicos Clásicos</h2>
+
+    <ol start="21">
+        <li>B</li>
+        <li>B</li>
+        <li>B</li>
+        <li>B</li>
+        <li>B</li>
+        <li>B</li>
+        <li>B</li>
+    </ol>
+
+</section>
+
+<section class="card">
+
+    <h2>✅ Verdadero o Falso (Bloque 2)</h2>
+
+    <ol start="28">
+        <li>Falso</li>
+        <li>Falso</li>
+        <li>Verdadero</li>
+        <li>Verdadero</li>
+        <li>Falso</li>
+    </ol>
+
+</section>
+
+<section class="card">
+
+    <h2>⚙️ Bloque 3: Microservicios, DDD y Observabilidad</h2>
+
+    <ol start="33">
+        <li>B</li>
+        <li>B</li>
+        <li>B</li>
+        <li>B</li>
+        <li>B</li>
+    </ol>
+
+</section>
+
+<section class="card">
+
+    <h2>✅ Verdadero o Falso (Bloque 3)</h2>
+
+    <ol start="38">
+        <li>Verdadero</li>
+        <li>Verdadero</li>
+        <li>Falso</li>
+        <li>Falso</li>
+        <li>Verdadero</li>
+    </ol>
+
+</section>
+
+<section class="card">
+
+    <h2>🚀 Bloque 4: Arquitecturas Orientadas a Eventos y Evolutivas</h2>
+
+    <ol start="43">
+        <li>B</li>
+        <li>B</li>
+        <li>B</li>
+        <li>B</li>
+        <li>B</li>
+    </ol>
+
+</section>
+
+<section class="card">
+
+    <h2>✅ Verdadero o Falso (Bloque 4)</h2>
+
+    <ol start="48">
+        <li>Falso</li>
+        <li>Verdadero</li>
+        <li>Verdadero</li>
+    </ol>
+
+</section>
+
+<section class="actividad">
+
+    <h2>🎯 Resultado</h2>
+
+    <p>
+        El examen parcial está compuesto por <strong>50 preguntas</strong> relacionadas con arquitectura de software, cubriendo fundamentos, estilos arquitectónicos, microservicios, observabilidad, eventos y arquitecturas evolutivas.
+    </p>
+
+    <div class="respuesta">
+
+        ✔ Total de preguntas: 50<br>
+        ✔ Preguntas de selección múltiple y Verdadero/Falso.<br>
+        ✔ Temas: C4, ADR, CQRS, EDA, DDD, Microservicios, Arquitectura Evolutiva y Resiliencia.
+
+    </div>
+
+</section>
+<!-- ====================== -->
+<!--      SEMANA 6         -->
+<!-- ====================== -->
+
+<section id="semana6" class="hero">
+
+    <h1>Semana 6</h1>
+
+    <p>
+        Patrones de Diseño I
+    </p>
+
+    <h3>
+        Patrones Creacionales y Estructurales
+    </h3>
+
+</section>
+
+<section class="card">
+
+    <h2>📘 ¿Qué son los Patrones de Diseño?</h2>
+
+    <p>
+        Los patrones de diseño son soluciones reutilizables para problemas
+        comunes que aparecen durante el desarrollo de software.
+        No representan código listo para copiar, sino una guía para
+        construir aplicaciones más organizadas, flexibles y fáciles
+        de mantener.
+    </p>
+
+    <h3>Beneficios principales</h3>
+
+    <ul>
+        <li>Facilitan la reutilización del código.</li>
+        <li>Reducen el acoplamiento entre componentes.</li>
+        <li>Mejoran la mantenibilidad.</li>
+        <li>Favorecen buenas prácticas de programación.</li>
+        <li>Permiten crear aplicaciones escalables.</li>
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>🧩 Clasificación de los Patrones GoF</h2>
+
+    <p>
+        Los patrones del catálogo Gang of Four (GoF) se dividen en tres
+        grandes categorías.
+    </p>
+
+    <ul>
+        <li><strong>Creacionales:</strong> ayudan en la creación de objetos.</li>
+        <li><strong>Estructurales:</strong> organizan clases y objetos.</li>
+        <li><strong>Comportamiento:</strong> administran la comunicación entre objetos.</li>
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>🏗️ Patrones Creacionales</h2>
+
+    <p>
+        Los patrones creacionales buscan controlar el proceso de creación
+        de objetos para hacerlo más flexible y desacoplado.
+    </p>
+
+    <ul>
+        <li>Ocultan la lógica de instanciación.</li>
+        <li>Reducen dependencias.</li>
+        <li>Permiten reutilizar configuraciones.</li>
+        <li>Facilitan la expansión del sistema.</li>
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>⭐ Singleton</h2>
+
+    <p>
+        Garantiza que una clase tenga una única instancia durante toda
+        la ejecución del programa y proporciona un punto global de acceso.
+    </p>
+
+    <h3>Aplicaciones</h3>
+
+    <ul>
+        <li>Conexión a base de datos.</li>
+        <li>Configuración global.</li>
+        <li>Registro de eventos (Logs).</li>
+        <li>Gestión de sesiones.</li>
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>🏭 Factory Method</h2>
+
+    <p>
+        Permite crear objetos sin especificar exactamente la clase
+        concreta que será instanciada.
+    </p>
+
+    <ul>
+        <li>Reduce dependencias.</li>
+        <li>Facilita nuevas implementaciones.</li>
+        <li>Favorece el principio Open/Closed.</li>
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>🏢 Abstract Factory</h2>
+
+    <p>
+        Permite crear familias completas de objetos relacionados
+        sin depender de clases concretas.
+    </p>
+
+    <ul>
+        <li>Interfaces compatibles.</li>
+        <li>Objetos relacionados.</li>
+        <li>Mayor reutilización.</li>
+        <li>Menor acoplamiento.</li>
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>🔨 Builder</h2>
+
+    <p>
+        Se utiliza cuando un objeto necesita construirse paso a paso
+        debido a que posee muchos atributos o configuraciones.
+    </p>
+
+    <ul>
+        <li>Construcción gradual.</li>
+        <li>Mayor legibilidad.</li>
+        <li>Objetos complejos.</li>
+        <li>Evita constructores extensos.</li>
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>📄 Prototype</h2>
+
+    <p>
+        Permite crear nuevos objetos copiando uno ya existente,
+        evitando construir nuevamente toda la información.
+    </p>
+
+    <ul>
+        <li>Clonación rápida.</li>
+        <li>Mayor rendimiento.</li>
+        <li>Reduce tiempo de creación.</li>
+    </ul>
+
+</section>
+<section class="card">
+
+    <h2>🏗️ Catálogo Creacional Completo</h2>
+
+    <p>
+        Los patrones creacionales ayudan a controlar la creación de objetos,
+        haciendo que el código sea más flexible y reutilizable.
+    </p>
+
+    <table class="tabla">
+        <tr>
+            <th>Patrón</th>
+            <th>Propósito</th>
+        </tr>
+
+        <tr>
+            <td>Singleton</td>
+            <td>Garantiza una única instancia de una clase.</td>
+        </tr>
+
+        <tr>
+            <td>Factory Method</td>
+            <td>Crea objetos sin especificar su clase concreta.</td>
+        </tr>
+
+        <tr>
+            <td>Abstract Factory</td>
+            <td>Produce familias completas de objetos relacionados.</td>
+        </tr>
+
+        <tr>
+            <td>Builder</td>
+            <td>Construye objetos complejos paso a paso.</td>
+        </tr>
+
+        <tr>
+            <td>Prototype</td>
+            <td>Crea nuevos objetos mediante clonación.</td>
+        </tr>
+
+    </table>
+
+</section>
+
+<section class="card">
+
+    <h2>💡 Ejemplo Resuelto: Singleton</h2>
+
+    <p>
+        El patrón Singleton se utiliza cuando únicamente debe existir una
+        instancia de una clase durante toda la ejecución del programa.
+    </p>
+
+<pre>
+class Conexion:
+
+    _instancia = None
+
+    def __new__(cls):
+
+        if cls._instancia is None:
+            cls._instancia = super().__new__(cls)
+
+        return cls._instancia
+
+
+a = Conexion()
+b = Conexion()
+
+print(a is b)
+# Resultado: True
+</pre>
+
+<p>
+    En este ejemplo ambas variables apuntan al mismo objeto, por lo que
+    únicamente existe una conexión compartida.
+</p>
+
+</section>
+
+<section class="card">
+
+    <h2>📚 Patrones Estructurales</h2>
+
+    <p>
+        Los patrones estructurales permiten organizar clases y objetos para
+        formar estructuras más flexibles y fáciles de mantener.
+    </p>
+
+    <ul>
+
+        <li>Adapter</li>
+
+        <li>Bridge</li>
+
+        <li>Composite</li>
+
+        <li>Decorator</li>
+
+        <li>Facade</li>
+
+        <li>Flyweight</li>
+
+        <li>Proxy</li>
+
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>🔌 Patrón Adapter</h2>
+
+    <p>
+        Adapter permite que dos clases incompatibles trabajen juntas mediante
+        una interfaz intermedia.
+    </p>
+
+    <h3>Ejemplo práctico</h3>
+
+    <p>
+        Si una API devuelve datos en un formato diferente al esperado por
+        nuestra aplicación, Adapter transforma la información sin modificar
+        el sistema original.
+    </p>
+
+    <div class="respuesta">
+
+        En mi criterio, Adapter facilita integrar servicios externos sin
+        alterar el código existente, reduciendo el acoplamiento y mejorando
+        el mantenimiento del software.
+
+    </div>
+
+</section>
+<section class="card">
+
+    <h2>💻 Laboratorio Práctico de la Semana</h2>
+
+    <p>
+        Durante esta práctica se aplicó el patrón <strong>Adapter</strong>,
+        permitiendo integrar un sistema antiguo con una nueva interfaz sin
+        modificar el código existente.
+    </p>
+
+    <h3>🎯 Problema</h3>
+
+    <p>
+        Se dispone de una clase antigua que entrega la información de un
+        estudiante en formato XML, mientras que la nueva aplicación necesita
+        recibir los datos en formato JSON.
+    </p>
+
+    <h3>💻 Código desarrollado</h3>
+
+<pre>
+class SistemaAntiguo:
+
+    def obtener_xml(self):
+        return "&lt;nombre&gt;Juan Pérez&lt;/nombre&gt;"
+
+
+class Adapter:
+
+    def __init__(self, sistema):
+        self.sistema = sistema
+
+    def obtener_json(self):
+
+        xml = self.sistema.obtener_xml()
+
+        return {
+            "nombre": "Juan Pérez"
+        }
+
+
+sistema = SistemaAntiguo()
+adaptador = Adapter(sistema)
+
+print(adaptador.obtener_json())
+</pre>
+
+    <h3>✅ Resultado obtenido</h3>
+
+<pre>
+{
+   "nombre":"Juan Pérez"
+}
+</pre>
+
+    <p>
+        Gracias al patrón Adapter fue posible reutilizar el sistema legado
+        sin modificar su implementación interna.
+    </p>
+
+</section>
+
+<section class="actividad">
+
+    <h2>📝 Actividad Resuelta</h2>
+
+    <p>
+        <strong>Enunciado:</strong><br>
+        Explique cómo el patrón Adapter puede utilizarse para integrar un
+        sistema heredado dentro de una aplicación moderna.
+    </p>
+
+    <div class="respuesta">
+
+        El patrón Adapter permite conectar componentes que poseen interfaces
+        incompatibles sin necesidad de modificar el código original.
+
+        En la práctica realizada, el sistema antiguo entregaba la información
+        en formato XML, mientras que la nueva aplicación requería datos en
+        formato JSON.
+
+        Para solucionar este problema se implementó una clase Adapter que
+        actuó como intermediario, convirtiendo la información al formato
+        esperado.
+
+        Gracias a este patrón fue posible reutilizar el sistema existente,
+        reducir el tiempo de desarrollo y evitar riesgos al modificar código
+        legado.
+
+    </div>
+
+</section>
+
+<section class="card">
+
+    <h2>📚 Conclusiones de la Semana</h2>
+
+    <ul>
+
+        <li>
+            Los patrones de diseño representan soluciones reutilizables para
+            problemas frecuentes en el desarrollo de software.
+        </li>
+
+        <li>
+            Los patrones creacionales facilitan la creación y administración
+            de objetos de forma eficiente.
+        </li>
+
+        <li>
+            Los patrones estructurales permiten integrar componentes con
+            interfaces diferentes manteniendo un bajo acoplamiento.
+        </li>
+
+        <li>
+            El patrón Adapter fue el principal tema práctico de la semana,
+            demostrando cómo integrar sistemas heredados con aplicaciones
+            modernas.
+        </li>
+
+        <li>
+            La correcta aplicación de los patrones mejora la mantenibilidad,
+            reutilización y escalabilidad del software.
+        </li>
+
+    </ul>
+
+</section>
+
+<section class="hero">
+
+    <h1>✅ Semana 6 Finalizada</h1>
+
+    <p>
+        Se estudiaron los Patrones de Diseño Creacionales y Estructurales,
+        aplicando el patrón Adapter mediante un laboratorio práctico
+        completamente funcional.
+    </p>
+
+</section>
+
+<!-- ====================== -->
+<!--      SEMANA 7         -->
+<!-- ====================== -->
+
+<section id="semana7" class="hero">
+
+    <h1>Semana 7</h1>
+
+    <p>
+        Patrones de Diseño II
+    </p>
+
+    <h3>
+        Patrones de Comportamiento: Algoritmos y Asignación de Responsabilidades
+    </h3>
+
+</section>
+
+<section class="card">
+
+    <h2>📘 ¿Qué son los Patrones de Comportamiento?</h2>
+
+    <p>
+        A diferencia de los patrones creacionales y estructurales,
+        los patrones de comportamiento se enfocan en los algoritmos,
+        la comunicación y la asignación de responsabilidades entre
+        los objetos de un sistema.
+    </p>
+
+    <p>
+        No solamente describen cómo interactúan los objetos,
+        sino también cómo distribuir correctamente las tareas
+        para obtener un software más flexible, reutilizable y fácil
+        de mantener.
+    </p>
+
+    <h3>Características principales</h3>
+
+    <ul>
+
+        <li>Definen la comunicación entre objetos.</li>
+
+        <li>Reducen el acoplamiento.</li>
+
+        <li>Encapsulan algoritmos.</li>
+
+        <li>Favorecen el principio de responsabilidad única.</li>
+
+        <li>Permiten modificar comportamientos sin afectar otras clases.</li>
+
+    </ul>
+
+    <div class="respuesta">
+
+        El objetivo principal es encapsular los procesos que varían,
+        permitiendo modificar el comportamiento del software sin alterar
+        el resto de la aplicación.
+
+    </div>
+
+</section>
+
+<section class="card">
+
+    <h2>📚 El Catálogo de Patrones de Comportamiento</h2>
+
+    <p>
+        La categoría de comportamiento del catálogo Gang of Four (GoF)
+        está formada por once patrones que resuelven distintos problemas
+        relacionados con la interacción entre objetos.
+    </p>
+
+</section>
+
+<section class="card">
+
+    <h2>📋 Catálogo Completo (1/3)</h2>
+
+    <table class="tabla">
+
+        <tr>
+            <th>Patrón</th>
+            <th>Descripción</th>
+        </tr>
+
+        <tr>
+            <td>Chain of Responsibility</td>
+            <td>Pasa una petición por varios objetos hasta que uno pueda procesarla.</td>
+        </tr>
+
+        <tr>
+            <td>Command</td>
+            <td>Convierte una solicitud en un objeto para desacoplar al emisor del receptor.</td>
+        </tr>
+
+        <tr>
+            <td>Interpreter</td>
+            <td>Define una representación para interpretar expresiones de un lenguaje.</td>
+        </tr>
+
+    </table>
+
+</section>
+
+<section class="card">
+
+    <h2>📋 Catálogo Completo (2/3)</h2>
+
+    <table class="tabla">
+
+        <tr>
+            <th>Patrón</th>
+            <th>Descripción</th>
+        </tr>
+
+        <tr>
+            <td>Iterator</td>
+            <td>Permite recorrer una colección sin exponer su implementación interna.</td>
+        </tr>
+
+        <tr>
+            <td>Mediator</td>
+            <td>Centraliza la comunicación entre varios objetos reduciendo el acoplamiento.</td>
+        </tr>
+
+        <tr>
+            <td>Memento</td>
+            <td>Permite guardar y restaurar el estado de un objeto.</td>
+        </tr>
+
+    </table>
+
+</section>
+
+<section class="card">
+
+    <h2>📋 Catálogo Completo (3/3)</h2>
+
+    <table class="tabla">
+
+        <tr>
+            <th>Patrón</th>
+            <th>Descripción</th>
+        </tr>
+
+        <tr>
+            <td>Observer</td>
+            <td>Notifica automáticamente a múltiples objetos cuando otro cambia de estado.</td>
+        </tr>
+
+        <tr>
+            <td>State</td>
+            <td>Permite modificar el comportamiento de un objeto cuando cambia su estado.</td>
+        </tr>
+
+        <tr>
+            <td>Strategy</td>
+            <td>Encapsula diferentes algoritmos que pueden intercambiarse dinámicamente.</td>
+        </tr>
+
+        <tr>
+            <td>Template Method</td>
+            <td>Define la estructura general de un algoritmo permitiendo personalizar algunos pasos.</td>
+        </tr>
+
+        <tr>
+            <td>Visitor</td>
+            <td>Permite agregar operaciones a estructuras de objetos sin modificar sus clases.</td>
+        </tr>
+
+    </table>
+
+</section>
+
+<section class="card">
+
+    <h2>🎯 Patrón Strategy</h2>
+
+    <p>
+        El patrón <strong>Strategy</strong> permite definir una familia de
+        algoritmos, encapsularlos en clases independientes y hacer que
+        puedan intercambiarse durante la ejecución del programa.
+    </p>
+
+    <p>
+        Gracias a este patrón se evita el uso excesivo de estructuras
+        condicionales (<strong>if/else</strong>) y se cumple el Principio
+        Abierto/Cerrado (Open/Closed Principle), ya que es posible agregar
+        nuevas estrategias sin modificar el código existente.
+    </p>
+
+    <h3>Aplicaciones</h3>
+
+    <ul>
+
+        <li>Diferentes métodos de pago.</li>
+
+        <li>Algoritmos de ordenamiento.</li>
+
+        <li>Cálculo de descuentos.</li>
+
+        <li>Motores de búsqueda.</li>
+
+        <li>Sistemas de recomendación.</li>
+
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>💻 Ejemplo: Patrón Strategy</h2>
+
+<pre>
+class EstrategiaPago:
+
+    def pagar(self,monto):
+        pass
+
+
+class PagoTarjeta(EstrategiaPago):
+
+    def pagar(self,monto):
+        print("Pago con tarjeta:",monto)
+
+
+class PagoEfectivo(EstrategiaPago):
+
+    def pagar(self,monto):
+        print("Pago en efectivo:",monto)
+
+
+class Compra:
+
+    def __init__(self,estrategia):
+        self.estrategia=estrategia
+
+    def realizar_pago(self,monto):
+        self.estrategia.pagar(monto)
+
+
+compra=Compra(PagoTarjeta())
+
+compra.realizar_pago(150)
+</pre>
+
+<p>
+
+Este ejemplo demuestra cómo una aplicación puede cambiar el algoritmo
+de pago sin modificar la lógica principal del sistema.
+
+</p>
+
+</section>
+<section class="card">
+
+    <h2>👀 Patrón Observer</h2>
+
+    <p>
+        El patrón <strong>Observer</strong> establece una relación
+        uno a muchos entre objetos. Cuando el objeto principal cambia
+        de estado, todos los objetos suscritos reciben una notificación
+        automáticamente.
+    </p>
+
+    <h3>Componentes principales</h3>
+
+    <ul>
+
+        <li><strong>Subject (Publisher):</strong> mantiene el estado del objeto y envía las notificaciones.</li>
+
+        <li><strong>Observers (Subscribers):</strong> reciben las notificaciones cuando ocurre un cambio.</li>
+
+        <li>Permite mantener bajo acoplamiento entre componentes.</li>
+
+        <li>Muy utilizado en interfaces gráficas y sistemas basados en eventos.</li>
+
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>💻 Ejemplo: Patrón Observer</h2>
+
+<pre>
+class Observador:
+
+    def actualizar(self,mensaje):
+        print(mensaje)
+
+
+class Publicador:
+
+    def __init__(self):
+        self.observadores=[]
+
+    def agregar(self,obs):
+        self.observadores.append(obs)
+
+    def notificar(self,mensaje):
+
+        for obs in self.observadores:
+            obs.actualizar(mensaje)
+
+
+usuario=Observador()
+
+sistema=Publicador()
+
+sistema.agregar(usuario)
+
+sistema.notificar("Nueva actualización disponible")
+</pre>
+
+<p>
+En este ejemplo el publicador informa automáticamente
+a todos los observadores registrados cuando ocurre un cambio.
+</p>
+
+</section>
+
+<section class="card">
+
+    <h2>🔄 Patrón State</h2>
+
+    <p>
+        El patrón <strong>State</strong> permite que un objeto cambie
+        su comportamiento cuando cambia su estado interno,
+        evitando grandes estructuras condicionales.
+    </p>
+
+    <ul>
+
+        <li>El comportamiento depende del estado.</li>
+
+        <li>Reduce el uso de if y switch.</li>
+
+        <li>Facilita el mantenimiento del código.</li>
+
+        <li>Cada estado posee su propia implementación.</li>
+
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>📌 ¿Cuándo aplicar cada Patrón?</h2>
+
+    <table class="tabla">
+
+        <tr>
+            <th>Problema de diseño</th>
+            <th>Patrón recomendado</th>
+        </tr>
+
+        <tr>
+            <td>Guardar y restaurar estados.</td>
+            <td>Memento</td>
+        </tr>
+
+        <tr>
+            <td>Procesar solicitudes por varios objetos.</td>
+            <td>Chain of Responsibility</td>
+        </tr>
+
+        <tr>
+            <td>El comportamiento cambia según el estado.</td>
+            <td>State</td>
+        </tr>
+
+        <tr>
+            <td>Desacoplar una solicitud del objeto que la ejecuta.</td>
+            <td>Command</td>
+        </tr>
+
+        <tr>
+            <td>Cambiar algoritmos dinámicamente.</td>
+            <td>Strategy</td>
+        </tr>
+
+        <tr>
+            <td>Notificar múltiples objetos automáticamente.</td>
+            <td>Observer</td>
+        </tr>
+
+    </table>
+
+</section>
+
+<section class="card">
+
+    <h2>🏛️ Diseño de Clases vs Arquitectura Limpia</h2>
+
+    <p>
+        Los patrones de comportamiento ayudan a organizar la lógica
+        interna de las clases y mejorar su comunicación.
+    </p>
+
+    <p>
+        En Arquitectura Limpia estos patrones suelen implementarse
+        dentro del dominio para mantener bajo acoplamiento y alta
+        cohesión entre los componentes.
+    </p>
+
+    <ul>
+
+        <li>Mayor mantenibilidad.</li>
+
+        <li>Separación clara de responsabilidades.</li>
+
+        <li>Facilidad para realizar pruebas.</li>
+
+        <li>Código reutilizable.</li>
+
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>🧪 Laboratorio Práctico: Sistema Automático</h2>
+
+    <p>
+        Se desarrolló un sistema de admisiones donde, al registrar
+        un estudiante, automáticamente se ejecutan diferentes procesos
+        sin modificar el código principal.
+    </p>
+
+    <h3>Procesos ejecutados</h3>
+
+    <ul>
+
+        <li>Generación de matrícula.</li>
+
+        <li>Envío de correo de bienvenida.</li>
+
+        <li>Registro académico.</li>
+
+    </ul>
+
+    <div class="respuesta">
+
+        Para resolver este problema se empleó el patrón
+        <strong>Observer</strong>, permitiendo agregar nuevos
+        procesos automáticos sin modificar el sistema existente.
+
+    </div>
+
+</section>
+
+<section class="actividad">
+
+    <h2>📝 Actividad Resuelta</h2>
+
+    <p>
+
+        <strong>Pregunta:</strong>
+
+        ¿Por qué el patrón Observer resulta adecuado para un sistema
+        de admisiones universitarias?
+
+    </p>
+
+    <div class="respuesta">
+
+        Porque permite que múltiples procesos se ejecuten
+        automáticamente cuando ocurre un evento importante,
+        como el registro de un estudiante.
+
+        De esta forma el sistema permanece desacoplado,
+        facilita futuras ampliaciones y reduce el mantenimiento.
+
+    </div>
+
+</section>
+
+<section class="card">
+
+    <h2>📚 Conclusiones de la Semana</h2>
+
+    <ul>
+
+        <li>Los patrones de comportamiento organizan la comunicación entre objetos.</li>
+
+        <li>Strategy encapsula diferentes algoritmos intercambiables.</li>
+
+        <li>Observer facilita la notificación automática entre componentes.</li>
+
+        <li>State modifica el comportamiento según el estado interno.</li>
+
+        <li>Command desacopla quien solicita una acción de quien la ejecuta.</li>
+
+        <li>Estos patrones favorecen el desarrollo de aplicaciones flexibles y mantenibles.</li>
+
+    </ul>
+
+</section>
+
+<section class="hero">
+
+    <h1>✅ Semana 7 Finalizada</h1>
+
+    <p>
+
+        Durante esta semana se estudiaron los principales
+        Patrones de Comportamiento del catálogo GoF,
+        comprendiendo cómo mejoran la interacción entre objetos
+        y favorecen el desarrollo de software limpio,
+        flexible y escalable.
+
+    </p>
+
+</section>
+<section class="card">
+
+    <h2>🌎 Ejemplos Reales de Aplicación</h2>
+
+    <p>
+        Los patrones de comportamiento se utilizan diariamente en sistemas
+        empresariales para organizar la comunicación entre componentes y
+        facilitar el mantenimiento del software.
+    </p>
+
+</section>
+
+<section class="card">
+
+    <h2>💳 Ejemplo Real 1: Patrón Strategy</h2>
+
+    <p>
+        Una plataforma de comercio electrónico como una tienda en línea permite
+        que el cliente elija cómo desea pagar su compra.
+    </p>
+
+    <ul>
+        <li>Pago con tarjeta de crédito.</li>
+        <li>Pago mediante PayPal.</li>
+        <li>Transferencia bancaria.</li>
+        <li>Pago contra entrega.</li>
+    </ul>
+
+    <p>
+        Cada forma de pago utiliza un algoritmo diferente para procesar la
+        transacción, pero la aplicación funciona exactamente igual para el
+        usuario. Gracias al patrón <strong>Strategy</strong>, la empresa puede
+        agregar nuevos métodos de pago sin modificar el resto del sistema.
+    </p>
+
+</section>
+
+<section class="card">
+
+    <h2>📢 Ejemplo Real 2: Patrón Observer</h2>
+
+    <p>
+        En una aplicación de entregas a domicilio, cuando un pedido cambia de
+        estado, varios sistemas son notificados automáticamente.
+    </p>
+
+    <ul>
+        <li>El cliente recibe una notificación en su celular.</li>
+        <li>Se envía un correo electrónico con el nuevo estado.</li>
+        <li>El repartidor recibe la nueva asignación.</li>
+        <li>El inventario descuenta automáticamente los productos vendidos.</li>
+    </ul>
+
+    <p>
+        Todo esto ocurre sin que los sistemas estén directamente conectados,
+        gracias al patrón <strong>Observer</strong>, que permite notificar a
+        todos los componentes cuando ocurre un evento.
+    </p>
+
+</section>
+
+<section class="card">
+
+    <h2>🏦 Ejemplo Real 3: Patrón State</h2>
+
+    <p>
+        Un cajero automático cambia su comportamiento dependiendo del estado
+        en el que se encuentra.
+    </p>
+
+    <ul>
+        <li>Esperando tarjeta.</li>
+        <li>Tarjeta insertada.</li>
+        <li>PIN validado.</li>
+        <li>Transacción en proceso.</li>
+        <li>Operación finalizada.</li>
+    </ul>
+
+    <p>
+        Cada estado habilita diferentes acciones para el usuario. El patrón
+        <strong>State</strong> permite cambiar el comportamiento del sistema
+        automáticamente sin utilizar largas cadenas de instrucciones
+        <strong>if-else</strong>.
+    </p>
+
+</section>
+
+<section class="actividad">
+
+    <h2>📝 Reflexión</h2>
+
+    <div class="respuesta">
+
+        Los patrones de comportamiento no son únicamente conceptos teóricos.
+        Empresas de comercio electrónico, bancos, aplicaciones móviles y
+        plataformas de transporte los utilizan para construir sistemas más
+        flexibles, escalables y fáciles de mantener.
+
+    </div>
+
+</section>
+
+<!-- ====================== -->
+<!--      SEMANA 8         -->
+<!-- ====================== -->
+
+<section id="semana8" class="hero">
+
+    <h1>Semana 8</h1>
+
+    <p>
+        Diseño Estratégico y APIs
+    </p>
+
+    <h3>
+        Alineando los límites del negocio, los equipos y la calidad técnica
+    </h3>
+
+</section>
+
+<section class="card">
+
+    <h2>📘 ¿Qué es el Diseño Estratégico?</h2>
+
+    <p>
+        El Diseño Estratégico busca organizar el software de acuerdo con la
+        estructura del negocio, permitiendo que cada parte del sistema tenga
+        responsabilidades claras y facilite el crecimiento de la organización.
+    </p>
+
+    <p>
+        Antes de escribir código es importante comprender cómo funciona el
+        negocio, cuáles son sus procesos y cómo deben dividirse los dominios
+        para evitar dependencias innecesarias.
+    </p>
+
+    <h3>Objetivos principales</h3>
+
+    <ul>
+
+        <li>Comprender el dominio del negocio.</li>
+
+        <li>Dividir correctamente el sistema.</li>
+
+        <li>Reducir el acoplamiento entre módulos.</li>
+
+        <li>Facilitar el mantenimiento del software.</li>
+
+        <li>Permitir el crecimiento de la aplicación.</li>
+
+    </ul>
+
+    <div class="respuesta">
+
+        El objetivo principal del Diseño Estratégico es que el software
+        represente correctamente la estructura del negocio para facilitar
+        su evolución y mantenimiento a largo plazo.
+
+    </div>
+
+</section>
+
+<section class="card">
+
+    <h2>🏢 Domain-Driven Design (DDD) Estratégico</h2>
+
+    <p>
+        Domain-Driven Design (DDD) propone diseñar el software tomando como
+        punto de partida el dominio del negocio y no únicamente la tecnología.
+    </p>
+
+    <p>
+        El modelo del sistema debe representar correctamente los procesos,
+        reglas y necesidades de la empresa para que el software sea fácil de
+        comprender, mantener y evolucionar.
+    </p>
+
+    <h3>Principios</h3>
+
+    <ul>
+
+        <li>El negocio guía el diseño del software.</li>
+
+        <li>El dominio se divide en diferentes contextos.</li>
+
+        <li>Los desarrolladores colaboran con expertos del negocio.</li>
+
+        <li>Se utiliza un lenguaje común entre todos los participantes.</li>
+
+        <li>Se favorece una arquitectura escalable.</li>
+
+    </ul>
+
+</section>
+
+<section class="card">
+
+    <h2>🌐 Bounded Contexts y Lenguaje Ubicuo</h2>
+
+    <p>
+        Un <strong>Bounded Context</strong> representa un límite dentro del
+        cual un conjunto de conceptos posee un significado específico.
+    </p>
+
+    <p>
+        Cada contexto mantiene sus propias reglas, entidades y procesos,
+        evitando conflictos con otros módulos del sistema.
+    </p>
+
+    <h3>Lenguaje Ubicuo</h3>
+
+    <ul>
+
+        <li>Todos utilizan los mismos términos.</li>
+
+        <li>Cada concepto posee un único significado.</li>
+
+        <li>Reduce errores de comunicación.</li>
+
+        <li>Facilita el trabajo entre desarrolladores y expertos.</li>
+
+        <li>Mejora la comprensión del dominio.</li>
+
+    </ul>
+
+    <h3>Ejemplo</h3>
+
+    <div class="respuesta">
+
+        En un sistema hospitalario, la palabra
+        <strong>Paciente</strong> siempre representa a la persona que
+        recibe atención médica.
+
+        En el contexto de Facturación pueden existir datos financieros
+        relacionados con el paciente, pero ambos módulos utilizan el mismo
+        término dentro de sus propios límites, evitando interpretaciones
+        incorrectas.
+
+    </div>
+
+</section>
+<section class="card">
+
+    <h2>🗺️ Context Mapping (Mapa de Contextos)</h2>
+
+    <p>
+        El Context Mapping permite representar la relación existente entre
+        diferentes Bounded Contexts dentro de una organización y cómo estos
+        intercambian información.
+    </p>
+
+    <p>
+        Su objetivo es comprender las dependencias entre los diferentes
+        dominios y establecer una comunicación clara entre ellos.
+    </p>
+
+    <h3>Relaciones comunes</h3>
+
+    <ul>
+
+        <li>
+            <strong>Shared Kernel:</strong>
+            Dos contextos comparten una parte del modelo y trabajan sobre
+            componentes comunes.
+        </li>
+
+        <li>
+            <strong>Customer/Supplier:</strong>
+            Un contexto depende de otro y existe una relación entre proveedor
+            y consumidor.
+        </li>
+
+        <li>
+            <strong>Conformist:</strong>
+            Un sistema adopta completamente el modelo definido por otro
+            contexto.
+        </li>
+
+        <li>
+            <strong>Anti-Corruption Layer:</strong>
+            Se utiliza una capa de traducción para proteger un dominio de
+            modelos externos.
+        </li>
+
+    </ul>
+
+</section>
+
+
+<section class="card">
+
+    <h2>🏛️ La Ley de Conway</h2>
+
+    <p>
+        La Ley de Conway establece que la estructura de un sistema refleja la
+        estructura de comunicación de la organización que lo desarrolla.
+    </p>
+
+    <p>
+        Esto significa que la forma en la que se organizan los equipos de
+        trabajo influye directamente en la arquitectura del software.
+    </p>
+
+    <h3>Principales ideas</h3>
+
+    <ul>
+
+        <li>
+            La comunicación entre equipos afecta el diseño del sistema.
+        </li>
+
+        <li>
+            Equipos organizados generan arquitecturas mejor estructuradas.
+        </li>
+
+        <li>
+            La colaboración reduce problemas de integración.
+        </li>
+
+        <li>
+            La arquitectura debe estar alineada con la organización.
+        </li>
+
+    </ul>
+
+</section>
+
+
+<section class="actividad">
+
+    <h2>📝 Actividad Resuelta</h2>
+
+    <p>
+
+        <strong>Enunciado:</strong><br>
+
+        Una empresa desarrolla un sistema de ventas utilizando tres equipos:
+        Ventas, Inventario y Facturación.
+
+        ¿Cómo puede ayudar el Diseño Estratégico a organizar correctamente
+        el sistema?
+
+    </p>
+
+
+    <div class="respuesta">
+
+        Cada equipo puede trabajar sobre un Bounded Context independiente,
+        teniendo sus propias reglas y responsabilidades.
+
+        La comunicación entre los contextos se realiza mediante interfaces
+        bien definidas, evitando dependencias innecesarias.
+
+        De esta manera el sistema mantiene bajo acoplamiento, facilita el
+        mantenimiento y permite agregar nuevas funcionalidades sin afectar
+        todo el sistema.
+
+    </div>
+
+</section>
+
+
+<section class="card">
+
+    <h2>👥 Socio-tecnología: Equipos vs Código</h2>
+
+    <p>
+        El éxito de un proyecto de software no depende únicamente de la
+        tecnología utilizada, sino también de la forma en que las personas
+        trabajan y colaboran.
+    </p>
+
+    <p>
+        Una comunicación adecuada entre equipos permite construir sistemas
+        más organizados, reducir errores y mejorar la calidad del producto
+        final.
+    </p>
+
+
+    <h3>Buenas prácticas</h3>
+
+    <ul>
+
+        <li>
+            Equipos multidisciplinarios.
+        </li>
+
+        <li>
+            Comunicación constante.
+        </li>
+
+        <li>
+            Objetivos compartidos.
+        </li>
+
+        <li>
+            Responsabilidades claramente definidas.
+        </li>
+
+        <li>
+            Colaboración entre áreas técnicas y de negocio.
+        </li>
+
+    </ul>
+
+</section>
+
+
+<section class="card">
+
+    <h2>⚠️ Deuda Técnica y APIs</h2>
+
+    <p>
+        La deuda técnica aparece cuando se toman decisiones rápidas durante
+        el desarrollo para cumplir objetivos de tiempo, dejando de lado
+        buenas prácticas de diseño.
+    </p>
+
+    <p>
+        En las APIs esto puede generar problemas de mantenimiento,
+        incompatibilidades entre versiones y dificultades para integrar
+        nuevos servicios.
+    </p>
+
+
+    <h3>Consecuencias</h3>
+
+    <ul>
+
+        <li>
+            Mayor costo de mantenimiento.
+        </li>
+
+        <li>
+            Mayor cantidad de errores.
+        </li>
+
+        <li>
+            Dificultad para evolucionar el sistema.
+        </li>
+
+        <li>
+            Incremento del tiempo de desarrollo.
+        </li>
+
+        <li>
+            Problemas de integración entre servicios.
+        </li>
+
+    </ul>
+
+</section>
+<section class="card">
+
+    <h2>👥 Socio-tecnología: Equipos vs Código</h2>
+
+    <p>
+        El éxito de un proyecto de software no depende únicamente de las
+        herramientas tecnológicas utilizadas, sino también de la forma en que
+        las personas trabajan, se comunican y toman decisiones.
+    </p>
+
+    <p>
+        La relación entre los equipos de desarrollo y la arquitectura del
+        sistema es fundamental para obtener aplicaciones mantenibles,
+        escalables y alineadas con los objetivos del negocio.
+    </p>
+
+    <h3>Buenas prácticas para una correcta organización</h3>
+
+    <ul>
+
+        <li>
+            Equipos multidisciplinarios con diferentes conocimientos.
+        </li>
+
+        <li>
+            Comunicación constante entre desarrolladores y expertos del negocio.
+        </li>
+
+        <li>
+            Objetivos compartidos para todo el equipo.
+        </li>
+
+        <li>
+            Responsabilidades claramente definidas.
+        </li>
+
+        <li>
+            Colaboración continua durante todo el ciclo de desarrollo.
+        </li>
+
+    </ul>
+
+</section>
+
+
+<section class="card">
+
+    <h2>⚠️ Deuda Técnica y APIs</h2>
+
+    <p>
+        La deuda técnica representa los problemas futuros que aparecen cuando
+        se toman decisiones rápidas durante el desarrollo, dejando de lado
+        buenas prácticas de diseño y calidad del software.
+    </p>
+
+    <p>
+        En el caso de las APIs, una mala planificación puede generar problemas
+        de integración, dificultades para actualizar servicios y dependencia
+        excesiva entre sistemas.
+    </p>
+
+    <h3>Consecuencias principales</h3>
+
+    <ul>
+
+        <li>
+            Mayor costo de mantenimiento.
+        </li>
+
+        <li>
+            Incremento de errores en el sistema.
+        </li>
+
+        <li>
+            Dificultad para agregar nuevas funcionalidades.
+        </li>
+
+        <li>
+            Mayor tiempo requerido para realizar cambios.
+        </li>
+
+        <li>
+            Problemas de compatibilidad entre versiones.
+        </li>
+
+    </ul>
+
+</section>
+
+
+<section class="card">
+
+    <h2>📊 El Cuadrante de Martin Fowler</h2>
+
+    <p>
+        Martin Fowler propone una clasificación de la deuda técnica según dos
+        aspectos principales: si la decisión fue tomada de manera consciente y
+        si fue realizada con buenas prácticas.
+    </p>
+
+
+    <table class="tabla">
+
+        <tr>
+            <th>
+                Tipo
+            </th>
+
+            <th>
+                Descripción
+            </th>
+        </tr>
+
+
+        <tr>
+
+            <td>
+                Prudente y deliberada
+            </td>
+
+            <td>
+                El equipo acepta temporalmente una solución rápida para cumplir
+                un objetivo específico.
+            </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>
+                Prudente e involuntaria
+            </td>
+
+            <td>
+                Se descubre posteriormente una solución mejor después de haber
+                implementado el sistema.
+            </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>
+                Imprudente y deliberada
+            </td>
+
+            <td>
+                Se ignoran las buenas prácticas aunque se conoce la existencia
+                del problema.
+            </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>
+                Imprudente e involuntaria
+            </td>
+
+            <td>
+                Aparece por falta de conocimiento o experiencia del equipo.
+            </td>
+
+        </tr>
+
+
+    </table>
+
+</section>
+
+
+<section class="card">
+
+    <h2>🔗 API Contracts para Mitigar Riesgos</h2>
+
+
+    <p>
+        Un API Contract es un acuerdo formal que define cómo dos sistemas
+        deben comunicarse entre sí.
+    </p>
+
+
+    <p>
+        Este contrato especifica los recursos disponibles, los parámetros
+        necesarios, formatos de respuesta y manejo de errores.
+    </p>
+
+
+    <h3>Beneficios principales</h3>
+
+
+    <ul>
+
+        <li>
+            Reduce errores durante la integración.
+        </li>
+
+        <li>
+            Facilita el trabajo entre diferentes equipos.
+        </li>
+
+        <li>
+            Permite crear pruebas automáticas.
+        </li>
+
+        <li>
+            Mejora la documentación del sistema.
+        </li>
+
+        <li>
+            Define claramente las responsabilidades de cada servicio.
+        </li>
+
+    </ul>
+
+
+</section>
+
+
+<section class="card">
+
+    <h2>🧪 Laboratorio Práctico: Plataforma de Comercio Electrónico</h2>
+
+
+    <p>
+        Se diseñó la arquitectura de una plataforma de comercio electrónico
+        aplicando los principios del Diseño Estratégico, Domain Driven Design
+        y contratos de APIs.
+    </p>
+
+
+    <h3>
+        Dominios identificados
+    </h3>
+
+
+    <ul>
+
+        <li>
+            Clientes.
+        </li>
+
+        <li>
+            Productos.
+        </li>
+
+        <li>
+            Inventario.
+        </li>
+
+        <li>
+            Pedidos.
+        </li>
+
+        <li>
+            Pagos.
+        </li>
+
+    </ul>
+
+
+    <h3>
+        Resultados obtenidos
+    </h3>
+
+
+    <ul>
+
+        <li>
+            Cada dominio trabaja con responsabilidades independientes.
+        </li>
+
+        <li>
+            Las APIs permiten la comunicación entre servicios.
+        </li>
+
+        <li>
+            La arquitectura permite agregar nuevas funcionalidades.
+        </li>
+
+        <li>
+            Se reduce el acoplamiento entre componentes.
+        </li>
+
+    </ul>
+
+
+</section>
+<section class="actividad">
+
+    <h2>📝 Actividad Resuelta</h2>
+
+
+    <p>
+
+        <strong>Enunciado:</strong><br>
+
+        Una empresa desarrolla una plataforma de ventas con diferentes equipos
+        encargados de clientes, productos y pagos.
+
+    </p>
+
+
+    <p>
+
+        ¿Cómo ayuda el Diseño Estratégico en este proyecto?
+
+    </p>
+
+
+    <div class="respuesta">
+
+
+        El Diseño Estratégico permite dividir el sistema en diferentes
+        dominios o Bounded Contexts donde cada equipo tiene responsabilidades
+        específicas.
+
+        <br><br>
+
+        El equipo de clientes puede encargarse únicamente de la gestión de
+        usuarios, mientras que productos administra el catálogo y pagos maneja
+        las transacciones.
+
+        <br><br>
+
+        Cada contexto se comunica mediante APIs bien definidas, reduciendo el
+        acoplamiento y facilitando que el sistema pueda crecer de manera
+        organizada.
+
+    </div>
+
+
+</section>
+
+
+
+<section class="card">
+
+
+    <h2>📚 Conclusiones de la Semana</h2>
+
+
+    <ul>
+
+
+        <li>
+            El Diseño Estratégico permite organizar el software tomando como
+            base las necesidades reales del negocio.
+        </li>
+
+
+        <li>
+            Domain-Driven Design ayuda a comprender mejor los procesos y reglas
+            del dominio.
+        </li>
+
+
+        <li>
+            Los Bounded Contexts permiten dividir sistemas grandes en partes
+            independientes.
+        </li>
+
+
+        <li>
+            La Ley de Conway demuestra que la organización de los equipos
+            influye directamente en la arquitectura del software.
+        </li>
+
+
+        <li>
+            Los API Contracts facilitan la comunicación entre servicios y
+            reducen problemas de integración.
+        </li>
+
+
+        <li>
+            Controlar la deuda técnica permite mantener aplicaciones más
+            fáciles de evolucionar.
+        </li>
+
+
+    </ul>
+
+
+</section>
+
+
+
+<section class="hero">
+
+
+    <h1>
+        ✅ Semana 8 Finalizada
+    </h1>
+
+
+    <p>
+
+        Durante esta semana se estudiaron los principios del Diseño Estratégico,
+        Domain-Driven Design, Bounded Contexts, Lenguaje Ubicuo, Ley de Conway,
+        Deuda Técnica y API Contracts.
+
+        Estos conceptos permiten crear arquitecturas alineadas con el negocio,
+        con mayor flexibilidad, escalabilidad y facilidad de mantenimiento.
+
+    </p>
+
+
+</section>
+
+
+
+<!-- ====================== -->
+<!-- EJEMPLOS REALES SEMANA 8 -->
+<!-- ====================== -->
+
+
+<section class="card">
+
+
+    <h2>
+        🌎 Ejemplo Real 1: Bounded Contexts en un Hospital
+    </h2>
+
+
+    <p>
+
+        Un hospital posee diferentes áreas que trabajan con información
+        relacionada, pero cada una tiene responsabilidades y reglas propias.
+
+    </p>
+
+
+    <ul>
+
+
+        <li>
+            Admisiones registra los datos de los pacientes.
+        </li>
+
+
+        <li>
+            Laboratorio administra los resultados de exámenes.
+        </li>
+
+
+        <li>
+            Farmacia controla medicamentos disponibles.
+        </li>
+
+
+        <li>
+            Facturación gestiona los cobros y pagos.
+        </li>
+
+
+    </ul>
+
+
+    <p>
+
+        Cada área representa un Bounded Context independiente.
+        La comunicación entre ellos se realiza mediante APIs,
+        permitiendo que cada módulo evolucione sin afectar a los demás.
+
+    </p>
+
+
+</section>
+
+
+
+<section class="card">
+
+
+    <h2>
+        🌎 Ejemplo Real 2: API Contracts en una Aplicación Bancaria
+    </h2>
+
+
+    <p>
+
+        Una aplicación móvil bancaria consulta información de una cuenta
+        mediante una API.
+
+        Para evitar errores entre sistemas se establece un contrato que define
+        exactamente la información que será enviada.
+
+    </p>
+
+
+
+<pre>
+
+GET /api/cuentas/12345
+
+
+Respuesta:
+
+
+{
+   "titular":"María López",
+   "saldo":1250.80,
+   "moneda":"USD"
+}
+
+</pre>
+
+
+
+    <p>
+
+        Gracias al API Contract, diferentes aplicaciones pueden consumir el
+        servicio sin conocer la lógica interna del sistema bancario.
+
+    </p>
+
+
+</section>
+<section class="card">
+
+
+    <h2>
+        🌎 Ejemplo Real 3: Ley de Conway
+    </h2>
+
+
+    <p>
+
+        Una empresa de desarrollo de software cuenta con diferentes equipos
+        encargados de áreas específicas del negocio.
+
+    </p>
+
+
+    <ul>
+
+
+        <li>
+            Equipo de Ventas.
+        </li>
+
+
+        <li>
+            Equipo de Inventario.
+        </li>
+
+
+        <li>
+            Equipo de Pagos.
+        </li>
+
+
+        <li>
+            Equipo de Reportes.
+        </li>
+
+
+    </ul>
+
+
+
+    <p>
+
+        Cada equipo desarrolla una parte independiente del sistema.
+        Debido a la forma en que está organizada la comunicación entre los
+        equipos, la arquitectura final del software termina reflejando esa
+        misma estructura.
+
+        <br><br>
+
+        Este comportamiento representa la Ley de Conway, donde la organización
+        interna de una empresa influye directamente en el diseño del sistema.
+
+    </p>
+
+
+</section>
+
+
+
+<section class="actividad">
+
+
+    <h2>
+        📝 Reflexión Final
+    </h2>
+
+
+
+    <div class="respuesta">
+
+
+        El Diseño Estratégico permite construir sistemas de software
+        organizados alrededor del negocio y no solamente alrededor de la
+        tecnología.
+
+
+        <br><br>
+
+
+        Aplicando conceptos como Domain-Driven Design, Bounded Contexts,
+        Lenguaje Ubicuo y API Contracts, las organizaciones pueden desarrollar
+        aplicaciones más escalables, flexibles y fáciles de mantener.
+
+
+        <br><br>
+
+
+        Además, comprender la relación entre equipos y arquitectura ayuda a
+        crear mejores estructuras de trabajo, reduciendo problemas de
+        comunicación y evitando dependencias innecesarias.
+
+
+    </div>
+
+
+</section>
+
+
+
+<section class="hero">
+
+
+    <h1>
+        🚀 Fin del Contenido Semana 8
+    </h1>
+
+
+    <p>
+
+        El Diseño Estratégico permite crear arquitecturas preparadas para el
+        crecimiento del negocio, facilitando la comunicación entre equipos,
+        la integración mediante APIs y la evolución continua del software.
+
+    </p>
+
+
+</section>
+<!-- ====================== -->
+<!--      SEMANA 9          -->
+<!-- ====================== -->
+
+<section id="semana9" class="hero">
+
+    <h1>Semana 9</h1>
+
+    <p>
+        Arquitectura Cloud-Native
+    </p>
+
+    <h3>
+        Diseñando para la Elasticidad, Resiliencia y Alta Disponibilidad Global
+    </h3>
+
+</section>
+
+
+<section class="card">
+
+    <h2>☁️ ¿Qué significa ser Nativo de la Nube?</h2>
+
+    <p>
+        Una arquitectura Cloud-Native consiste en diseñar aplicaciones
+        específicamente para aprovechar las capacidades de la computación
+        en la nube desde su inicio.
+    </p>
+
+    <p>
+        No significa simplemente tomar una aplicación antigua y colocarla
+        dentro de una máquina virtual en servicios como AWS, Azure o Google
+        Cloud. Ese proceso se conoce como <strong>Cloud Hosted</strong>.
+    </p>
+
+    <p>
+        Las aplicaciones Cloud-Native están construidas utilizando tecnologías
+        modernas que permiten escalabilidad automática, alta disponibilidad,
+        recuperación ante fallos y despliegues continuos.
+    </p>
+
+
+    <h3>Características principales</h3>
+
+    <ul>
+
+        <li>
+            Diseñadas desde el inicio para ambientes cloud.
+        </li>
+
+        <li>
+            Permiten escalar recursos según la demanda.
+        </li>
+
+        <li>
+            Tienen tolerancia a fallos de infraestructura.
+        </li>
+
+        <li>
+            Facilitan actualizaciones frecuentes sin detener el servicio.
+        </li>
+
+        <li>
+            Utilizan automatización para administrar aplicaciones.
+        </li>
+
+    </ul>
+
+
+    <div class="respuesta">
+
+        Ser Cloud-Native significa crear aplicaciones preparadas para
+        aprovechar al máximo la nube mediante automatización, elasticidad
+        y arquitecturas distribuidas.
+
+    </div>
+
+</section>
+
+
+
+<section class="card">
+
+    <h2>🌐 Definición según la CNCF</h2>
+
+    <p>
+        La Cloud Native Computing Foundation (CNCF) define las tecnologías
+        nativas de la nube como aquellas que permiten construir y ejecutar
+        aplicaciones escalables en entornos modernos y dinámicos como nubes
+        públicas, privadas e híbridas.
+    </p>
+
+
+    <p>
+        Estas tecnologías permiten que las organizaciones desarrollen
+        sistemas más rápidos, flexibles y preparados para responder a los
+        cambios del negocio.
+    </p>
+
+
+    <h3>Objetivos principales</h3>
+
+    <ul>
+
+        <li>
+            Crear aplicaciones escalables.
+        </li>
+
+        <li>
+            Mejorar la disponibilidad del sistema.
+        </li>
+
+        <li>
+            Automatizar procesos de desarrollo y despliegue.
+        </li>
+
+        <li>
+            Reducir tiempos de entrega.
+        </li>
+
+    </ul>
+
+
+</section>
+
+
+
+
+<section class="card">
+
+    <h2>☁️ Cloud Hosted vs Cloud Native</h2>
+
+
+    <table class="tabla">
+
+        <tr>
+
+            <th>Cloud Hosted</th>
+
+            <th>Cloud Native</th>
+
+        </tr>
+
+
+        <tr>
+
+            <td>
+                Aplicación tradicional trasladada a la nube.
+            </td>
+
+            <td>
+                Aplicación diseñada específicamente para la nube.
+            </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>
+                Generalmente utiliza máquinas virtuales.
+            </td>
+
+            <td>
+                Utiliza contenedores, microservicios y automatización.
+            </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>
+                Escalamiento principalmente manual.
+            </td>
+
+            <td>
+                Escalamiento automático según la demanda.
+            </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>
+                Mayor dependencia de infraestructura.
+            </td>
+
+            <td>
+                Mayor flexibilidad y adaptación.
+            </td>
+
+        </tr>
+
+
+    </table>
+
+
+</section>
+
+
+
+
+<section class="card">
+
+    <h2>🏛️ Los Cuatro Pilares Cloud-Native</h2>
+
+    <p>
+        La arquitectura Cloud-Native se basa principalmente en cuatro pilares
+        tecnológicos que permiten crear aplicaciones modernas, escalables y
+        resistentes.
+    </p>
+
+
+</section>
+
+
+
+
+<section class="card">
+
+    <h2>📦 1. Contenedores</h2>
+
+
+    <p>
+        Los contenedores permiten empaquetar una aplicación junto con todas
+        sus dependencias, configuraciones y librerías necesarias para que
+        funcione correctamente en cualquier ambiente.
+    </p>
+
+
+    <p>
+        La tecnología más utilizada actualmente para crear contenedores es
+        Docker.
+    </p>
+
+
+    <h3>Beneficios</h3>
+
+    <ul>
+
+        <li>
+            Mayor portabilidad entre ambientes.
+        </li>
+
+        <li>
+            Menor consumo de recursos.
+        </li>
+
+        <li>
+            Inicio rápido de aplicaciones.
+        </li>
+
+        <li>
+            Aislamiento entre servicios.
+        </li>
+
+    </ul>
+
+
+</section>
+
+
+
+
+<section class="card">
+
+    <h2>🔗 2. Microservicios</h2>
+
+
+    <p>
+        Los microservicios son una arquitectura donde una aplicación grande
+        se divide en pequeños servicios independientes que cumplen funciones
+        específicas.
+    </p>
+
+
+    <p>
+        Cada servicio puede desarrollarse, actualizarse y desplegarse de
+        manera independiente sin afectar todo el sistema.
+    </p>
+
+
+    <h3>Características</h3>
+
+
+    <ul>
+
+        <li>
+            Servicios independientes.
+        </li>
+
+        <li>
+            Bajo acoplamiento.
+        </li>
+
+        <li>
+            Escalamiento individual.
+        </li>
+
+        <li>
+            Mayor facilidad de mantenimiento.
+        </li>
+
+    </ul>
+
+
+</section>
+
+
+
+
+<section class="card">
+
+    <h2>🔄 3. CI/CD Automatizado</h2>
+
+
+    <p>
+        CI/CD significa Integración Continua y Entrega Continua.
+        Es un conjunto de prácticas que automatizan el proceso desde la
+        creación del código hasta su despliegue en producción.
+    </p>
+
+
+    <h3>Proceso general</h3>
+
+    <ul>
+
+        <li>
+            El desarrollador crea cambios en el código.
+        </li>
+
+        <li>
+            Se ejecutan pruebas automáticas.
+        </li>
+
+        <li>
+            Se genera una nueva versión.
+        </li>
+
+        <li>
+            La aplicación se despliega automáticamente.
+        </li>
+
+    </ul>
+
+
+</section>
+
+
+
+
+<section class="card">
+
+    <h2>⚙️ 4. DevOps e Infraestructura Declarativa</h2>
+
+
+    <p>
+        DevOps combina desarrollo y operaciones para mejorar la comunicación,
+        automatización y velocidad de entrega del software.
+    </p>
+
+
+    <p>
+        La infraestructura declarativa permite definir mediante archivos cuál
+        debe ser el estado deseado del sistema, dejando que las herramientas
+        automaticen su configuración.
+    </p>
+
+
+    <h3>Ejemplos de herramientas</h3>
+
+
+    <ul>
+
+        <li>
+            Docker.
+        </li>
+
+        <li>
+            Kubernetes.
+        </li>
+
+        <li>
+            Terraform.
+        </li>
+
+        <li>
+            GitHub Actions.
+        </li>
+
+    </ul>
+
+
+</section>
+<section class="card">
+
+    <h2>🛡️ Patrones de Resiliencia Distribuidos</h2>
+
+
+    <p>
+        En una arquitectura Cloud-Native se asume que cualquier componente
+        puede fallar en algún momento. Por esta razón, los sistemas deben
+        diseñarse con mecanismos que permitan recuperarse automáticamente
+        ante errores.
+    </p>
+
+
+    <p>
+        Los patrones de resiliencia ayudan a evitar que un fallo pequeño
+        provoque la caída completa de toda la aplicación.
+    </p>
+
+
+    <h3>Objetivos de la resiliencia</h3>
+
+
+    <ul>
+
+        <li>
+            Mantener la disponibilidad del sistema.
+        </li>
+
+        <li>
+            Reducir el impacto de errores.
+        </li>
+
+        <li>
+            Recuperar servicios automáticamente.
+        </li>
+
+        <li>
+            Mejorar la experiencia del usuario.
+        </li>
+
+    </ul>
+
+
+</section>
+
+
+
+
+<section class="card">
+
+    <h2>⚡ Patrón Circuit Breaker (Disyuntor)</h2>
+
+
+    <p>
+        El patrón Circuit Breaker evita que una falla en un servicio interno
+        o externo provoque una falla en cadena dentro de todo el sistema.
+    </p>
+
+
+    <p>
+        Funciona de manera similar a un interruptor eléctrico: cuando detecta
+        demasiados errores, bloquea temporalmente las llamadas al servicio
+        afectado para proteger la aplicación.
+    </p>
+
+
+    <h3>Ejemplo práctico</h3>
+
+
+    <p>
+        Una aplicación de compras consulta un servicio externo de pagos.
+        Si el servicio de pagos está caído, Circuit Breaker evita enviar
+        miles de solicitudes que solamente generarían errores.
+    </p>
+
+
+</section>
+
+
+
+
+<section class="card">
+
+    <h2>🔴 Estados del Circuit Breaker</h2>
+
+
+    <table class="tabla">
+
+
+        <tr>
+
+            <th>Estado</th>
+
+            <th>Descripción</th>
+
+        </tr>
+
+
+        <tr>
+
+            <td>
+                Closed (Cerrado)
+            </td>
+
+            <td>
+                El sistema funciona normalmente y las solicitudes pasan
+                correctamente hacia el servicio.
+            </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>
+                Open (Abierto)
+            </td>
+
+            <td>
+                Se detectan demasiados errores y el circuito bloquea las
+                solicitudes para evitar saturación.
+            </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>
+                Half-Open (Semi-Abierto)
+            </td>
+
+            <td>
+                Permite algunas solicitudes de prueba para comprobar si el
+                servicio ya se recuperó.
+            </td>
+
+        </tr>
+
+
+    </table>
+
+
+</section>
+
+
+
+
+<section class="card">
+
+    <h2>📦 Contenedores vs Máquinas Virtuales</h2>
+
+
+    <p>
+        Tanto los contenedores como las máquinas virtuales permiten ejecutar
+        aplicaciones aisladas, pero trabajan de diferente manera.
+    </p>
+
+
+</section>
+
+
+
+
+<section class="card">
+
+
+    <h2>📊 Comparación: Contenedores y Máquinas Virtuales</h2>
+
+
+    <table class="tabla">
+
+
+        <tr>
+
+            <th>Característica</th>
+
+            <th>Máquinas Virtuales (VM)</th>
+
+            <th>Contenedores</th>
+
+        </tr>
+
+
+
+        <tr>
+
+            <td>
+                Nivel de aislamiento
+            </td>
+
+            <td>
+                A nivel de hardware mediante un hipervisor.
+            </td>
+
+            <td>
+                A nivel del sistema operativo utilizando el kernel compartido.
+            </td>
+
+        </tr>
+
+
+
+        <tr>
+
+            <td>
+                Peso en disco
+            </td>
+
+            <td>
+                Gigabytes porque incluye un sistema operativo completo.
+            </td>
+
+            <td>
+                Megabytes porque contiene únicamente la aplicación y librerías.
+            </td>
+
+        </tr>
+
+
+
+        <tr>
+
+            <td>
+                Tiempo de inicio
+            </td>
+
+            <td>
+                Minutos.
+            </td>
+
+            <td>
+                Segundos o milisegundos.
+            </td>
+
+        </tr>
+
+
+
+        <tr>
+
+            <td>
+                Uso de recursos
+            </td>
+
+            <td>
+                Menor eficiencia porque reserva recursos fijos.
+            </td>
+
+            <td>
+                Mayor eficiencia porque utiliza recursos dinámicos.
+            </td>
+
+        </tr>
+
+
+
+        <tr>
+
+            <td>
+                Portabilidad
+            </td>
+
+            <td>
+                Depende de la configuración de la máquina virtual.
+            </td>
+
+            <td>
+                Alta portabilidad entre diferentes ambientes.
+            </td>
+
+        </tr>
+
+
+    </table>
+
+
+</section>
+
+
+
+
+<section class="card">
+
+
+    <h2>✅ Ventajas de utilizar Contenedores</h2>
+
+
+    <ul>
+
+
+        <li>
+            Funcionan igual en desarrollo, pruebas y producción.
+        </li>
+
+
+        <li>
+            Consumen menos recursos que una máquina virtual.
+        </li>
+
+
+        <li>
+            Permiten despliegues rápidos.
+        </li>
+
+
+        <li>
+            Facilitan la implementación de microservicios.
+        </li>
+
+
+        <li>
+            Mejoran la escalabilidad de las aplicaciones.
+        </li>
+
+
+    </ul>
+
+
+</section>
+
+
+
+
+<section class="card">
+
+
+    <h2>❌ Desventajas de utilizar Contenedores</h2>
+
+
+    <ul>
+
+
+        <li>
+            Requieren conocimientos de administración de contenedores.
+        </li>
+
+
+        <li>
+            La seguridad debe ser configurada correctamente.
+        </li>
+
+
+        <li>
+            La administración de muchos contenedores puede volverse compleja.
+        </li>
+
+
+        <li>
+            Comparten el kernel del sistema operativo.
+        </li>
+
+
+    </ul>
+
+
+</section>
+
+
+
+
+<section class="card">
+
+
+    <h2>🖥️ Ventajas de utilizar Máquinas Virtuales</h2>
+
+
+    <ul>
+
+
+        <li>
+            Proporcionan un aislamiento completo.
+        </li>
+
+
+        <li>
+            Permiten ejecutar diferentes sistemas operativos en un mismo servidor.
+        </li>
+
+
+        <li>
+            Tienen herramientas maduras de administración.
+        </li>
+
+
+        <li>
+            Son adecuadas para aplicaciones tradicionales.
+        </li>
+
+
+    </ul>
+
+
+</section>
+
+
+
+
+<section class="card">
+
+
+    <h2>⚠️ Desventajas de utilizar Máquinas Virtuales</h2>
+
+
+    <ul>
+
+
+        <li>
+            Mayor consumo de memoria y almacenamiento.
+        </li>
+
+
+        <li>
+            Tiempo de inicio más lento.
+        </li>
+
+
+        <li>
+            Menor densidad de aplicaciones por servidor.
+        </li>
+
+
+        <li>
+            Escalamiento más lento comparado con contenedores.
+        </li>
+
+
+    </ul>
+
+
+</section>
+<!-- ====================== -->
+<!--      KUBERNETES         -->
+<!-- ====================== -->
+
+
+<section class="card">
+
+    <h2>☸️ Orquestación con Kubernetes (K8s)</h2>
+
+
+    <p>
+        Kubernetes es una plataforma de código abierto utilizada para
+        automatizar la administración, implementación y escalamiento de
+        aplicaciones ejecutadas mediante contenedores.
+    </p>
+
+
+    <p>
+        Actualmente es considerado el estándar de facto para administrar
+        contenedores en ambientes de producción debido a su capacidad para
+        gestionar cientos o miles de servicios automáticamente.
+    </p>
+
+
+    <h3>Funciones principales</h3>
+
+
+    <ul>
+
+        <li>
+            Automatiza el despliegue de aplicaciones.
+        </li>
+
+        <li>
+            Administra contenedores a gran escala.
+        </li>
+
+        <li>
+            Controla la disponibilidad de los servicios.
+        </li>
+
+        <li>
+            Permite escalar aplicaciones según la demanda.
+        </li>
+
+    </ul>
+
+
+</section>
+
+
+
+
+<section class="card">
+
+    <h2>🚀 ¿Qué problemas resuelve Kubernetes?</h2>
+
+
+    <p>
+        Administrar manualmente cientos de contenedores Docker es una tarea
+        compleja y poco eficiente. Kubernetes automatiza el ciclo de vida
+        completo de los contenedores.
+    </p>
+
+
+    <h3>Problemas solucionados</h3>
+
+
+    <ul>
+
+
+        <li>
+            Creación automática de contenedores.
+        </li>
+
+
+        <li>
+            Reinicio de servicios cuando ocurre un fallo.
+        </li>
+
+
+        <li>
+            Distribución de tráfico entre diferentes instancias.
+        </li>
+
+
+        <li>
+            Escalamiento automático según la cantidad de usuarios.
+        </li>
+
+
+        <li>
+            Actualizaciones sin detener completamente la aplicación.
+        </li>
+
+
+    </ul>
+
+
+</section>
+
+
+
+
+<section class="card">
+
+    <h2>❤️ Self-Healing (Autoreparación)</h2>
+
+
+    <p>
+        Una de las características más importantes de Kubernetes es la
+        capacidad de autorepararse.
+    </p>
+
+
+    <p>
+        Si un contenedor falla o deja de responder, Kubernetes detecta el
+        problema y crea automáticamente una nueva instancia para mantener
+        el servicio disponible.
+    </p>
+
+
+    <h3>Ejemplo</h3>
+
+
+    <div class="respuesta">
+
+        Una aplicación tiene 3 contenedores funcionando.
+        Si uno falla, Kubernetes crea otro contenedor automáticamente para
+        mantener siempre las 3 réplicas disponibles.
+
+    </div>
+
+
+</section>
+
+
+
+
+<section class="card">
+
+    <h2>📈 Horizontal Scaling (Escalamiento Horizontal)</h2>
+
+
+    <p>
+        Kubernetes permite aumentar o disminuir automáticamente la cantidad
+        de contenedores según el tráfico que recibe una aplicación.
+    </p>
+
+
+    <p>
+        Esto permite utilizar más recursos cuando existe mucha demanda y
+        reducir recursos cuando disminuye la cantidad de usuarios.
+    </p>
+
+
+    <h3>Ejemplo</h3>
+
+
+    <div class="respuesta">
+
+
+        Una tienda en línea recibe miles de usuarios durante una promoción.
+        Kubernetes aumenta automáticamente las réplicas del servicio de
+        compras para soportar el incremento de tráfico.
+
+
+    </div>
+
+
+</section>
+
+
+
+
+<section class="card">
+
+    <h2>🔎 Service Discovery</h2>
+
+
+    <p>
+        Service Discovery permite que los servicios dentro de Kubernetes
+        puedan encontrarse y comunicarse automáticamente sin configurar
+        manualmente las direcciones IP.
+    </p>
+
+
+    <p>
+        Kubernetes utiliza nombres de servicios internos y balanceadores de
+        carga para dirigir correctamente las solicitudes.
+    </p>
+
+
+    <h3>Beneficios</h3>
+
+
+    <ul>
+
+
+        <li>
+            Comunicación automática entre servicios.
+        </li>
+
+
+        <li>
+            Balanceo de carga integrado.
+        </li>
+
+
+        <li>
+            Mayor facilidad para administrar microservicios.
+        </li>
+
+
+        <li>
+            Reduce configuraciones manuales.
+        </li>
+
+
+    </ul>
+
+
+</section>
+
+
+
+
+<section class="card">
+
+    <h2>📊 Ventajas de utilizar Kubernetes</h2>
+
+
+    <table class="tabla">
+
+
+        <tr>
+
+            <th>Ventaja</th>
+
+            <th>Descripción</th>
+
+        </tr>
+
+
+        <tr>
+
+            <td>
+                Escalabilidad automática
+            </td>
+
+            <td>
+                Permite aumentar o reducir contenedores según la demanda.
+            </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>
+                Alta disponibilidad
+            </td>
+
+            <td>
+                Mantiene los servicios funcionando aunque existan fallos.
+            </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>
+                Automatización
+            </td>
+
+            <td>
+                Reduce tareas manuales de administración.
+            </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>
+                Recuperación automática
+            </td>
+
+            <td>
+                Reinicia contenedores dañados automáticamente.
+            </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>
+                Portabilidad
+            </td>
+
+            <td>
+                Puede ejecutarse en diferentes proveedores cloud.
+            </td>
+
+        </tr>
+
+
+    </table>
+
+
+</section>
+
+
+
+
+<section class="card">
+
+    <h2>⚠️ Desventajas de utilizar Kubernetes</h2>
+
+
+    <table class="tabla">
+
+
+        <tr>
+
+            <th>Desventaja</th>
+
+            <th>Descripción</th>
+
+        </tr>
+
+
+        <tr>
+
+            <td>
+                Complejidad inicial
+            </td>
+
+            <td>
+                Requiere conocimientos especializados para configurarlo.
+            </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>
+                Mayor administración
+            </td>
+
+            <td>
+                Los clústeres grandes necesitan monitoreo constante.
+            </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>
+                Curva de aprendizaje
+            </td>
+
+            <td>
+                Sus conceptos pueden ser difíciles para principiantes.
+            </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>
+                Consumo adicional
+            </td>
+
+            <td>
+                Necesita recursos adicionales para ejecutar sus componentes.
+            </td>
+
+        </tr>
+
+
+    </table>
+
+
+</section>
+
+
+
+
+<section class="card">
+
+
+    <h2>🌎 Ejemplo Real: Kubernetes en una Plataforma de Streaming</h2>
+
+
+    <p>
+        Una plataforma de streaming recibe millones de usuarios diariamente.
+        Para mantener la disponibilidad utiliza Kubernetes para administrar
+        miles de contenedores.
+    </p>
+
+
+    <ul>
+
+
+        <li>
+            Aumenta servidores durante horarios de alta demanda.
+        </li>
+
+
+        <li>
+            Reinicia servicios cuando presentan errores.
+        </li>
+
+
+        <li>
+            Distribuye usuarios entre diferentes servidores.
+        </li>
+
+
+        <li>
+            Permite actualizar servicios sin apagar la plataforma.
+        </li>
+
+
+    </ul>
+
+
+</section>
+<!-- ====================== -->
+<!--      12 FACTOR APPS    -->
+<!-- ====================== -->
+
+
+<section class="card">
+
+    <h2>📋 La Metodología de los 12-Factor Apps</h2>
+
+
+    <p>
+        La metodología 12-Factor Apps es un conjunto de buenas prácticas
+        utilizadas para construir aplicaciones modernas preparadas para
+        ambientes Cloud-Native.
+    </p>
+
+
+    <p>
+        Su objetivo principal es crear aplicaciones portables, escalables
+        y fáciles de mantener, separando correctamente el código, la
+        configuración y la infraestructura.
+    </p>
+
+
+    <h3>Objetivos principales</h3>
+
+
+    <ul>
+
+        <li>
+            Facilitar despliegues rápidos y seguros.
+        </li>
+
+        <li>
+            Mejorar la escalabilidad de las aplicaciones.
+        </li>
+
+        <li>
+            Separar configuración del código fuente.
+        </li>
+
+        <li>
+            Permitir ejecutar la aplicación en diferentes ambientes.
+        </li>
+
+        <li>
+            Mejorar la administración de aplicaciones distribuidas.
+        </li>
+
+    </ul>
+
+
+</section>
+
+
+
+
+<section class="card">
+
+    <h2>⚙️ Factor III: Configuración</h2>
+
+
+    <p>
+        El tercer factor establece que toda la configuración de una aplicación
+        debe estar separada del código fuente.
+    </p>
+
+
+    <p>
+        Los datos sensibles como contraseñas, claves API, usuarios de base de
+        datos y variables de entorno nunca deben estar escritos directamente
+        dentro del código.
+    </p>
+
+
+    <h3>Ejemplo incorrecto</h3>
+
+
+<pre>
+
+conexion = database.connect(
+    user="admin",
+    password="123456"
+)
+
+</pre>
+
+
+    <h3>Ejemplo correcto</h3>
+
+
+<pre>
+
+conexion = database.connect(
+    user=DB_USER,
+    password=DB_PASSWORD
+)
+
+</pre>
+
+
+    <p>
+        Las variables se almacenan externamente mediante archivos de entorno
+        como <strong>.env</strong> o servicios de configuración cloud.
+    </p>
+
+
+    <h3>Beneficios</h3>
+
+
+    <ul>
+
+        <li>
+            Mayor seguridad.
+        </li>
+
+        <li>
+            Fácil cambio entre ambientes.
+        </li>
+
+        <li>
+            Evita exponer información privada.
+        </li>
+
+    </ul>
+
+
+</section>
+
+
+
+
+<section class="card">
+
+    <h2>🔄 Factor VI: Procesos Stateless (Sin Estado)</h2>
+
+
+    <p>
+        Una aplicación Cloud-Native debe funcionar como uno o más procesos
+        independientes que no almacenan información permanente dentro del
+        servidor donde se ejecutan.
+    </p>
+
+
+    <p>
+        Toda información importante debe almacenarse en servicios externos
+        como bases de datos, almacenamiento cloud o sistemas especializados.
+    </p>
+
+
+    <h3>Ejemplo</h3>
+
+
+    <div class="respuesta">
+
+        Una aplicación de comercio electrónico no guarda el carrito de compras
+        en la memoria del servidor. El carrito se almacena en una base de
+        datos para que cualquier servidor pueda acceder a la información.
+
+    </div>
+
+
+    <h3>Ventajas</h3>
+
+
+    <ul>
+
+        <li>
+            Permite escalar fácilmente.
+        </li>
+
+        <li>
+            Facilita reemplazar servidores.
+        </li>
+
+        <li>
+            Mejora la disponibilidad del sistema.
+        </li>
+
+        <li>
+            Evita pérdida de información cuando un contenedor falla.
+        </li>
+
+
+    </ul>
+
+
+</section>
+
+
+
+
+<section class="card">
+
+    <h2>📝 Factor XI: Logs</h2>
+
+
+    <p>
+        Este factor indica que una aplicación debe tratar los registros
+        (logs) como un flujo continuo de eventos y no como archivos guardados
+        dentro del servidor.
+    </p>
+
+
+    <p>
+        Los logs deben enviarse a sistemas externos especializados que
+        permitan analizarlos y monitorearlos.
+    </p>
+
+
+    <h3>Ejemplos de información registrada</h3>
+
+
+    <ul>
+
+        <li>
+            Errores del sistema.
+        </li>
+
+        <li>
+            Acciones realizadas por usuarios.
+        </li>
+
+        <li>
+            Tiempo de respuesta de servicios.
+        </li>
+
+        <li>
+            Eventos importantes de la aplicación.
+        </li>
+
+    </ul>
+
+
+    <h3>Herramientas utilizadas</h3>
+
+
+    <ul>
+
+        <li>
+            Elasticsearch.
+        </li>
+
+        <li>
+            Grafana.
+        </li>
+
+        <li>
+            Prometheus.
+        </li>
+
+        <li>
+            Servicios de monitoreo cloud.
+        </li>
+
+    </ul>
+
+
+</section>
+
+
+
+
+<section class="card">
+
+    <h2>🧪 Laboratorio Práctico: Aplicación Cloud-Native</h2>
+
+
+    <p>
+        En el laboratorio se plantea transformar una aplicación tradicional
+        en una aplicación preparada para la nube mediante contenedores.
+    </p>
+
+
+    <p>
+        Para esto se utiliza una API desarrollada previamente y se crea una
+        imagen Docker que permita ejecutarla en diferentes ambientes.
+    </p>
+
+
+    <h3>Objetivos del laboratorio</h3>
+
+
+    <ul>
+
+        <li>
+            Crear una imagen Docker de la aplicación.
+        </li>
+
+        <li>
+            Utilizar variables de entorno externas.
+        </li>
+
+        <li>
+            Preparar la aplicación para despliegues automáticos.
+        </li>
+
+        <li>
+            Garantizar que funcione igual en cualquier ambiente.
+        </li>
+
+
+    </ul>
+
+
+</section>
+
+
+
+
+<section class="card">
+
+    <h2>🐳 Dockerfile en una Aplicación Cloud-Native</h2>
+
+
+    <p>
+        Un Dockerfile contiene las instrucciones necesarias para crear una
+        imagen de contenedor con todo lo necesario para ejecutar una
+        aplicación.
+    </p>
+
+
+    <h3>Ejemplo básico</h3>
+
+
+<pre>
+
+FROM python:3.11-slim
+
+WORKDIR /app
+
+COPY requirements.txt .
+
+RUN pip install -r requirements.txt
+
+COPY .
+
+CMD ["uvicorn",
+"main:app",
+"--host",
+"0.0.0.0"]
+
+</pre>
+
+
+    <p>
+        El uso de imágenes ligeras como <strong>python-slim</strong> reduce
+        el tamaño del contenedor y mejora los tiempos de despliegue.
+    </p>
+
+
+</section>
+
+
+
+
+<section class="actividad">
+
+    <h2>📝 Actividad Resuelta</h2>
+
+
+    <p>
+
+        <strong>Pregunta:</strong>
+
+        ¿Por qué una aplicación Cloud-Native debe separar la configuración
+        del código fuente?
+
+    </p>
+
+
+    <div class="respuesta">
+
+
+        Porque permite mantener la seguridad y flexibilidad del sistema.
+        Las credenciales, conexiones a bases de datos y configuraciones
+        pueden cambiar sin modificar el código de la aplicación.
+
+        Además facilita mover la aplicación entre ambientes como desarrollo,
+        pruebas y producción.
+
+
+    </div>
+
+
+</section>
+<section class="card">
+
+    <h2>📦 Contenedores en Arquitectura Cloud-Native</h2>
+
+    <p>
+        Los contenedores son una tecnología fundamental dentro de la arquitectura
+        Cloud-Native porque permiten empaquetar una aplicación junto con todas
+        sus dependencias necesarias para ejecutarse correctamente.
+    </p>
+
+    <p>
+        A diferencia de una máquina virtual, un contenedor comparte el sistema
+        operativo del servidor donde se ejecuta, utilizando menos recursos y
+        permitiendo iniciar aplicaciones rápidamente.
+    </p>
+
+    <h3>Características principales</h3>
+
+    <ul>
+
+        <li>
+            Aislamiento de aplicaciones mediante espacios independientes.
+        </li>
+
+        <li>
+            Portabilidad entre diferentes ambientes.
+        </li>
+
+        <li>
+            Menor consumo de memoria y almacenamiento.
+        </li>
+
+        <li>
+            Creación rápida de nuevos entornos.
+        </li>
+
+        <li>
+            Facilidad para automatizar despliegues.
+        </li>
+
+    </ul>
+
+</section>
+
+
+<section class="card">
+
+    <h2>🐳 Docker como Tecnología de Contenedores</h2>
+
+    <p>
+        Docker es una plataforma que permite crear, ejecutar y administrar
+        contenedores de software.
+    </p>
+
+    <p>
+        Una imagen Docker contiene todo lo necesario para ejecutar una aplicación:
+        código fuente, librerías, configuraciones y dependencias.
+    </p>
+
+
+    <h3>Elementos principales de Docker</h3>
+
+    <ul>
+
+        <li>
+            <strong>Imagen:</strong>
+            plantilla que contiene la aplicación y sus dependencias.
+        </li>
+
+        <li>
+            <strong>Contenedor:</strong>
+            instancia ejecutándose de una imagen.
+        </li>
+
+        <li>
+            <strong>Dockerfile:</strong>
+            archivo donde se definen las instrucciones para construir una imagen.
+        </li>
+
+        <li>
+            <strong>Docker Hub:</strong>
+            repositorio donde se almacenan y comparten imágenes.
+        </li>
+
+    </ul>
+
+</section>
+
+
+<section class="card">
+
+    <h2>⚙️ Microservicios en Cloud-Native</h2>
+
+    <p>
+        Los microservicios son una arquitectura donde una aplicación grande
+        se divide en pequeños servicios independientes.
+    </p>
+
+    <p>
+        Cada servicio tiene una responsabilidad específica y puede desarrollarse,
+        desplegarse y escalarse de manera independiente.
+    </p>
+
+
+    <h3>Características</h3>
+
+    <ul>
+
+        <li>
+            Bajo acoplamiento entre servicios.
+        </li>
+
+        <li>
+            Escalamiento independiente.
+        </li>
+
+        <li>
+            Diferentes tecnologías pueden utilizarse en cada servicio.
+        </li>
+
+        <li>
+            Facilita equipos pequeños y especializados.
+        </li>
+
+    </ul>
+
+
+</section>
+
+
+<section class="card">
+
+    <h2>🔗 Comunicación entre Microservicios</h2>
+
+    <p>
+        Los microservicios necesitan comunicarse entre ellos mediante
+        mecanismos definidos para intercambiar información.
+    </p>
+
+
+    <h3>Métodos comunes de comunicación</h3>
+
+
+    <ul>
+
+        <li>
+            <strong>REST API:</strong>
+            comunicación mediante solicitudes HTTP.
+        </li>
+
+        <li>
+            <strong>Mensajería:</strong>
+            intercambio de eventos mediante colas.
+        </li>
+
+        <li>
+            <strong>Eventos:</strong>
+            un servicio informa cambios para que otros reaccionen.
+        </li>
+
+    </ul>
+
+
+    <div class="respuesta">
+
+        Una arquitectura basada en microservicios permite que cada componente
+        evolucione independientemente, reduciendo impactos cuando un servicio
+        necesita modificarse.
+
+    </div>
+
+
+</section>
+
+
+<section class="card">
+
+    <h2>🔄 Integración Continua y Despliegue Continuo (CI/CD)</h2>
+
+
+    <p>
+
+        CI/CD representa un conjunto de prácticas que automatizan el proceso
+        de desarrollo, pruebas y publicación de aplicaciones.
+
+    </p>
+
+
+    <h3>Integración Continua (CI)</h3>
+
+
+    <p>
+
+        Consiste en integrar constantemente los cambios realizados por los
+        desarrolladores y ejecutar pruebas automáticas para detectar errores.
+
+    </p>
+
+
+    <h3>Despliegue Continuo (CD)</h3>
+
+
+    <p>
+
+        Permite publicar automáticamente nuevas versiones del software después
+        de superar las validaciones necesarias.
+
+    </p>
+
+
+    <h3>Beneficios</h3>
+
+
+    <ul>
+
+        <li>
+            Entregas más rápidas.
+        </li>
+
+        <li>
+            Menor cantidad de errores.
+        </li>
+
+        <li>
+            Automatización del proceso.
+        </li>
+
+        <li>
+            Mayor confianza en los cambios realizados.
+        </li>
+
+    </ul>
+
+
+</section>
+<section class="card">
+
+    <h2>🚀 DevOps dentro de la Arquitectura Cloud-Native</h2>
+
+    <p>
+        DevOps es una cultura de trabajo que une los equipos de desarrollo
+        (Development) y operaciones (Operations) con el objetivo de crear,
+        probar y entregar software de manera rápida y confiable.
+    </p>
+
+    <p>
+        En una arquitectura Cloud-Native, DevOps permite automatizar procesos,
+        mejorar la colaboración y administrar infraestructuras modernas.
+    </p>
+
+
+    <h3>Principios principales de DevOps</h3>
+
+    <ul>
+
+        <li>
+            Automatización de procesos repetitivos.
+        </li>
+
+        <li>
+            Integración continua del código.
+        </li>
+
+        <li>
+            Despliegues frecuentes y seguros.
+        </li>
+
+        <li>
+            Monitoreo constante de las aplicaciones.
+        </li>
+
+        <li>
+            Colaboración entre equipos técnicos.
+        </li>
+
+    </ul>
+
+
+</section>
+
+
+<section class="card">
+
+    <h2>⚙️ Infraestructura como Código (IaC)</h2>
+
+    <p>
+        La Infraestructura como Código permite administrar servidores,
+        redes y servicios mediante archivos de configuración en lugar
+        de realizar configuraciones manuales.
+    </p>
+
+
+    <p>
+        Esto permite crear ambientes idénticos, repetir configuraciones
+        y reducir errores humanos.
+    </p>
+
+
+    <h3>Ventajas de IaC</h3>
+
+    <ul>
+
+        <li>
+            Automatización de infraestructura.
+        </li>
+
+        <li>
+            Mayor rapidez para crear ambientes.
+        </li>
+
+        <li>
+            Control mediante versiones.
+        </li>
+
+        <li>
+            Menos errores de configuración.
+        </li>
+
+        <li>
+            Facilidad para replicar sistemas.
+        </li>
+
+    </ul>
+
+
+    <h3>Ejemplos de herramientas</h3>
+
+
+    <ul>
+
+        <li>
+            Terraform.
+        </li>
+
+        <li>
+            Ansible.
+        </li>
+
+        <li>
+            AWS CloudFormation.
+        </li>
+
+        <li>
+            Kubernetes YAML.
+        </li>
+
+    </ul>
+
+
+</section>
+
+
+<section class="card">
+
+    <h2>🛡️ Patrones de Resiliencia en Sistemas Distribuidos</h2>
+
+
+    <p>
+        En ambientes Cloud-Native se considera que los errores pueden ocurrir
+        en cualquier momento debido a fallos de red, servidores o servicios
+        externos.
+    </p>
+
+
+    <p>
+        Por esta razón se aplican patrones de resiliencia que permiten que
+        las aplicaciones continúen funcionando aunque existan problemas.
+    </p>
+
+
+    <h3>Principales patrones</h3>
+
+
+    <ul>
+
+        <li>
+            Circuit Breaker.
+        </li>
+
+        <li>
+            Retry (Reintentos controlados).
+        </li>
+
+        <li>
+            Timeout.
+        </li>
+
+        <li>
+            Fallback.
+        </li>
+
+        <li>
+            Load Balancing.
+        </li>
+
+
+    </ul>
+
+
+</section>
+
+
+
+<section class="card">
+
+    <h2>⚡ Patrón Circuit Breaker (Disyuntor)</h2>
+
+
+    <p>
+        El patrón Circuit Breaker evita que un fallo en un servicio provoque
+        un problema mayor dentro de todo el sistema.
+    </p>
+
+
+    <p>
+        Cuando detecta demasiados errores, bloquea temporalmente las llamadas
+        hacia el servicio afectado para evitar una saturación.
+    </p>
+
+
+    <h3>Estados del Circuit Breaker</h3>
+
+
+    <table class="tabla">
+
+        <tr>
+
+            <th>
+                Estado
+            </th>
+
+            <th>
+                Funcionamiento
+            </th>
+
+        </tr>
+
+
+        <tr>
+
+            <td>
+                Cerrado
+            </td>
+
+            <td>
+                El servicio funciona normalmente y permite solicitudes.
+            </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>
+                Abierto
+            </td>
+
+            <td>
+                Detecta fallos y bloquea las llamadas temporalmente.
+            </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>
+                Semi-Abierto
+            </td>
+
+            <td>
+                Permite algunas solicitudes de prueba para verificar
+                si el servicio volvió a funcionar.
+            </td>
+
+        </tr>
+
+
+    </table>
+
+
+</section>
+
+
+
+<section class="card">
+
+    <h2>🌐 Ejemplo de Circuit Breaker</h2>
+
+
+    <p>
+
+        Una aplicación bancaria consulta un servicio externo para verificar
+        el tipo de cambio de moneda.
+
+    </p>
+
+
+    <p>
+
+        Si el servicio externo falla constantemente, el Circuit Breaker
+        evita enviar miles de solicitudes y responde temporalmente con
+        información almacenada en caché.
+
+    </p>
+
+
+    <div class="respuesta">
+
+
+        El sistema continúa disponible aunque un servicio externo presente
+        problemas, evitando fallos en cadena.
+
+    </div>
+
+
+</section>
+
+
+
+<section class="card">
+
+    <h2>☸️ Kubernetes en Arquitecturas Cloud-Native</h2>
+
+
+    <p>
+
+        Kubernetes es una plataforma de orquestación que permite administrar
+        contenedores automáticamente en ambientes de producción.
+
+    </p>
+
+
+    <p>
+
+        Su objetivo es controlar grandes cantidades de contenedores,
+        asegurando disponibilidad, escalabilidad y recuperación automática.
+
+    </p>
+
+
+    <h3>Funciones principales de Kubernetes</h3>
+
+
+    <ul>
+
+
+        <li>
+            Administración automática de contenedores.
+        </li>
+
+
+        <li>
+            Escalamiento horizontal.
+        </li>
+
+
+        <li>
+            Balanceo de carga.
+        </li>
+
+
+        <li>
+            Recuperación automática ante fallos.
+        </li>
+
+
+        <li>
+            Actualizaciones sin detener el servicio.
+        </li>
+
+
+    </ul>
+
+
+</section>
+<section class="card">
+
+    <h2>☸️ Componentes principales de Kubernetes</h2>
+
+
+    <p>
+        Kubernetes utiliza diferentes componentes para administrar los
+        contenedores y garantizar que las aplicaciones funcionen correctamente
+        dentro de un entorno distribuido.
+    </p>
+
+
+    <h3>Elementos principales</h3>
+
+
+    <table class="tabla">
+
+        <tr>
+
+            <th>
+                Componente
+            </th>
+
+            <th>
+                Descripción
+            </th>
+
+        </tr>
+
+
+        <tr>
+
+            <td>
+                Cluster
+            </td>
+
+            <td>
+                Conjunto de máquinas que trabajan juntas para ejecutar
+                aplicaciones contenedorizadas.
+            </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>
+                Node
+            </td>
+
+            <td>
+                Máquina física o virtual donde se ejecutan los contenedores.
+            </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>
+                Pod
+            </td>
+
+            <td>
+                Unidad mínima de ejecución en Kubernetes que contiene
+                uno o varios contenedores.
+            </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>
+                Deployment
+            </td>
+
+            <td>
+                Define cómo deben crearse y mantenerse los Pods.
+            </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>
+                Service
+            </td>
+
+            <td>
+                Permite la comunicación y descubrimiento entre servicios.
+            </td>
+
+        </tr>
+
+
+    </table>
+
+
+</section>
+
+
+
+<section class="card">
+
+    <h2>❤️ Self-Healing en Kubernetes</h2>
+
+
+    <p>
+
+        Una de las características más importantes de Kubernetes es la
+        capacidad de recuperación automática conocida como Self-Healing.
+
+    </p>
+
+
+    <p>
+
+        Kubernetes monitorea constantemente los contenedores y cuando detecta
+        un problema intenta solucionarlo automáticamente.
+
+    </p>
+
+
+    <h3>Ejemplos de recuperación automática</h3>
+
+
+    <ul>
+
+        <li>
+            Reiniciar un contenedor que dejó de funcionar.
+        </li>
+
+
+        <li>
+            Crear nuevamente un Pod eliminado.
+        </li>
+
+
+        <li>
+            Reubicar aplicaciones en otro servidor disponible.
+        </li>
+
+
+        <li>
+            Mantener siempre la cantidad deseada de réplicas.
+        </li>
+
+
+    </ul>
+
+
+    <div class="respuesta">
+
+        Kubernetes permite que las aplicaciones continúen funcionando sin
+        intervención manual constante, aumentando la disponibilidad del sistema.
+
+    </div>
+
+
+</section>
+
+
+
+<section class="card">
+
+    <h2>📈 Horizontal Scaling</h2>
+
+
+    <p>
+
+        El escalamiento horizontal consiste en aumentar o disminuir la cantidad
+        de instancias de una aplicación dependiendo de la demanda.
+
+    </p>
+
+
+    <p>
+
+        Kubernetes puede crear nuevos Pods automáticamente cuando aumenta el
+        tráfico y reducirlos cuando la demanda disminuye.
+
+    </p>
+
+
+    <h3>Ejemplo</h3>
+
+
+    <p>
+
+        Una tienda en línea recibe miles de usuarios durante una promoción.
+        Kubernetes aumenta automáticamente el número de contenedores para
+        soportar las nuevas solicitudes.
+
+    </p>
+
+
+</section>
+
+
+
+<section class="card">
+
+    <h2>🔎 Service Discovery en Kubernetes</h2>
+
+
+    <p>
+
+        En una arquitectura con muchos microservicios es necesario que los
+        servicios puedan encontrarse y comunicarse entre ellos.
+
+    </p>
+
+
+    <p>
+
+        Kubernetes proporciona mecanismos internos de descubrimiento mediante
+        Services, evitando configurar manualmente las direcciones de cada
+        componente.
+
+    </p>
+
+
+    <h3>Beneficios</h3>
+
+
+    <ul>
+
+
+        <li>
+            Comunicación automática entre servicios.
+        </li>
+
+
+        <li>
+            Balanceo de solicitudes.
+        </li>
+
+
+        <li>
+            Menor configuración manual.
+        </li>
+
+
+        <li>
+            Mayor facilidad para escalar aplicaciones.
+        </li>
+
+
+    </ul>
+
+
+</section>
+
+
+
+<section class="card">
+
+    <h2>📋 Metodología 12-Factor Apps</h2>
+
+
+    <p>
+
+        12-Factor Apps es un conjunto de principios creados para construir
+        aplicaciones modernas preparadas para ambientes Cloud-Native.
+
+    </p>
+
+
+    <p>
+
+        Su objetivo es crear aplicaciones portables, escalables y fáciles
+        de administrar.
+
+    </p>
+
+
+    <h3>Principios destacados</h3>
+
+
+    <ul>
+
+
+        <li>
+            Código base único administrado mediante control de versiones.
+        </li>
+
+
+        <li>
+            Separación de configuraciones del código.
+        </li>
+
+
+        <li>
+            Uso de procesos independientes.
+        </li>
+
+
+        <li>
+            Administración de logs como flujos de eventos.
+        </li>
+
+
+        <li>
+            Uso de servicios externos para almacenamiento.
+        </li>
+
+
+    </ul>
+
+
+</section>
+
+
+
+<section class="card">
+
+    <h2>⚙️ Factor III: Configuración</h2>
+
+
+    <p>
+
+        Las configuraciones de una aplicación deben mantenerse separadas del
+        código fuente.
+
+    </p>
+
+
+    <p>
+
+        Información como contraseñas, claves de acceso y conexiones a bases
+        de datos deben manejarse mediante variables de entorno.
+
+    </p>
+
+
+    <h3>Ejemplo</h3>
+
+
+<pre>
+
+DATABASE_HOST=localhost
+
+DATABASE_USER=admin
+
+DATABASE_PASSWORD=123456
+
+DATABASE_NAME=ventas
+
+</pre>
+
+
+    <p>
+
+        Esta práctica permite utilizar la misma aplicación en diferentes
+        ambientes como desarrollo, pruebas y producción.
+
+    </p>
+
+
+</section>
+
+
+
+<section class="card">
+
+    <h2>🔄 Factor VI: Procesos Stateless</h2>
+
+
+    <p>
+
+        Una aplicación Cloud-Native debe evitar guardar información importante
+        dentro del contenedor.
+
+    </p>
+
+
+    <p>
+
+        Los procesos deben ser independientes y cualquier información
+        permanente debe almacenarse en servicios externos como bases de datos.
+
+    </p>
+
+
+    <h3>Ventajas</h3>
+
+
+    <ul>
+
+
+        <li>
+            Facilita el escalamiento.
+        </li>
+
+
+        <li>
+            Permite reemplazar contenedores fácilmente.
+        </li>
+
+
+        <li>
+            Mejora la disponibilidad.
+        </li>
+
+
+    </ul>
+
+
+</section>
+<section class="card">
+
+    <h2>📝 Factor XI: Logs como Flujo de Eventos</h2>
+
+
+    <p>
+        En una arquitectura Cloud-Native, los registros de una aplicación
+        (logs) deben tratarse como flujos de eventos y no como archivos
+        almacenados dentro del servidor.
+    </p>
+
+
+    <p>
+        Los contenedores pueden ser creados y eliminados constantemente,
+        por esta razón los logs deben enviarse hacia sistemas externos
+        especializados en almacenamiento y análisis.
+    </p>
+
+
+    <h3>Características principales</h3>
+
+
+    <ul>
+
+        <li>
+            Los logs se generan continuamente.
+        </li>
+
+        <li>
+            Permiten monitorear el comportamiento de la aplicación.
+        </li>
+
+        <li>
+            Facilitan la detección de errores.
+        </li>
+
+        <li>
+            Ayudan al análisis de rendimiento.
+        </li>
+
+    </ul>
+
+
+    <h3>Ejemplos de herramientas de monitoreo</h3>
+
+
+    <ul>
+
+        <li>
+            Elasticsearch.
+        </li>
+
+        <li>
+            Grafana.
+        </li>
+
+        <li>
+            Prometheus.
+        </li>
+
+        <li>
+            Datadog.
+        </li>
+
+    </ul>
+
+
+</section>
+
+
+
+<section class="card">
+
+    <h2>🧪 Laboratorio Práctico Cloud-Native</h2>
+
+
+    <p>
+
+        El objetivo del laboratorio es aplicar los conceptos de arquitectura
+        Cloud-Native mediante la creación de un contenedor para una aplicación.
+
+    </p>
+
+
+    <p>
+
+        La aplicación debe ejecutarse de la misma forma tanto en un ambiente
+        local como en un ambiente simulado de nube.
+
+    </p>
+
+
+    <h3>Objetivos del laboratorio</h3>
+
+
+    <ul>
+
+        <li>
+            Crear una imagen Docker de una aplicación.
+        </li>
+
+        <li>
+            Configurar variables de entorno.
+        </li>
+
+        <li>
+            Utilizar imágenes optimizadas.
+        </li>
+
+        <li>
+            Garantizar la portabilidad del sistema.
+        </li>
+
+    </ul>
+
+
+</section>
+
+
+
+<section class="card">
+
+    <h2>🐳 Dockerfile en Aplicaciones Cloud-Native</h2>
+
+
+    <p>
+
+        El Dockerfile es un archivo que contiene instrucciones para construir
+        automáticamente una imagen Docker.
+
+    </p>
+
+
+    <p>
+
+        Define la imagen base, dependencias, archivos necesarios y comando
+        de inicio de la aplicación.
+
+    </p>
+
+
+
+<pre>
+
+FROM python:3.11-slim
+
+WORKDIR /app
+
+COPY requirements.txt .
+
+RUN pip install -r requirements.txt
+
+COPY . .
+
+CMD ["uvicorn",
+"main:app",
+"--host",
+"0.0.0.0"]
+
+</pre>
+
+
+
+    <h3>Explicación del Dockerfile</h3>
+
+
+    <ul>
+
+
+        <li>
+            <strong>FROM:</strong>
+            define la imagen base utilizada.
+        </li>
+
+
+        <li>
+            <strong>WORKDIR:</strong>
+            establece el directorio de trabajo.
+        </li>
+
+
+        <li>
+            <strong>COPY:</strong>
+            copia archivos hacia el contenedor.
+        </li>
+
+
+        <li>
+            <strong>RUN:</strong>
+            instala dependencias necesarias.
+        </li>
+
+
+        <li>
+            <strong>CMD:</strong>
+            indica el comando de ejecución.
+        </li>
+
+
+    </ul>
+
+
+</section>
+
+
+
+<section class="card">
+
+    <h2>📦 Optimización de Imágenes Docker</h2>
+
+
+    <p>
+
+        En ambientes Cloud-Native es importante crear imágenes pequeñas,
+        seguras y rápidas de descargar.
+
+    </p>
+
+
+    <h3>Buenas prácticas</h3>
+
+
+    <ul>
+
+
+        <li>
+            Utilizar imágenes ligeras como Alpine o Slim.
+        </li>
+
+
+        <li>
+            Eliminar archivos innecesarios.
+        </li>
+
+
+        <li>
+            Evitar instalar herramientas que no sean necesarias.
+        </li>
+
+
+        <li>
+            Usar construcción multi-etapa.
+        </li>
+
+
+    </ul>
+
+
+
+    <div class="respuesta">
+
+        Una imagen optimizada reduce costos de infraestructura, mejora los
+        tiempos de despliegue y disminuye posibles vulnerabilidades.
+
+    </div>
+
+
+</section>
+
+
+
+<section class="card">
+
+    <h2>🔐 Seguridad Básica en Contenedores</h2>
+
+
+    <p>
+
+        La seguridad es un aspecto fundamental dentro de las aplicaciones
+        Cloud-Native porque los contenedores manejan código que estará
+        expuesto en ambientes productivos.
+
+    </p>
+
+
+    <h3>Buenas prácticas de seguridad</h3>
+
+
+    <ul>
+
+
+        <li>
+            Ejecutar contenedores con usuarios sin privilegios.
+        </li>
+
+
+        <li>
+            Mantener imágenes actualizadas.
+        </li>
+
+
+        <li>
+            No almacenar contraseñas dentro del código.
+        </li>
+
+
+        <li>
+            Utilizar variables de entorno para configuraciones sensibles.
+        </li>
+
+
+        <li>
+            Analizar vulnerabilidades de imágenes.
+        </li>
+
+
+    </ul>
+
+
+</section>
+
+
+
+<section class="actividad">
+
+    <h2>📝 Actividad Resuelta</h2>
+
+
+    <p>
+
+        <strong>Pregunta:</strong><br>
+
+        ¿Por qué una aplicación Cloud-Native debe utilizar variables de entorno
+        en lugar de guardar configuraciones dentro del código?
+
+    </p>
+
+
+    <div class="respuesta">
+
+
+        Porque permite separar la configuración de la aplicación,
+        aumentando la seguridad y facilitando el despliegue en diferentes
+        ambientes como desarrollo, pruebas y producción.
+
+        Además evita exponer información sensible como contraseñas
+        o claves de acceso dentro del código fuente.
+
+
+    </div>
+
+
+</section>
+
+
+
+<section class="card">
+
+    <h2>📚 Conclusiones de la Semana</h2>
+
+
+    <ul>
+
+
+        <li>
+            La arquitectura Cloud-Native permite crear aplicaciones diseñadas
+            específicamente para ambientes modernos de nube.
+        </li>
+
+
+        <li>
+            Los contenedores facilitan la portabilidad y eficiencia del software.
+        </li>
+
+
+        <li>
+            Los microservicios permiten dividir sistemas grandes en componentes
+            independientes.
+        </li>
+
+
+        <li>
+            Kubernetes automatiza la administración y escalamiento de
+            contenedores.
+        </li>
+
+
+        <li>
+            Los patrones de resiliencia permiten mantener sistemas disponibles
+            frente a fallos.
+        </li>
+
+
+        <li>
+            Las prácticas 12-Factor Apps ayudan a construir aplicaciones
+            preparadas para producción.
+        </li>
+
+
+        <li>
+            DevOps y CI/CD permiten entregar software de forma rápida,
+            segura y automatizada.
+        </li>
+
+
+    </ul>
+
+
+</section>
+
+
+
+<section class="hero">
+
+    <h1>✅ Semana 9 Finalizada</h1>
+
+
+    <p>
+
+        Durante esta semana se estudiaron los fundamentos de la Arquitectura
+        Cloud-Native, comprendiendo el uso de contenedores, microservicios,
+        Kubernetes, DevOps, patrones de resiliencia y buenas prácticas
+        para construir aplicaciones escalables, disponibles y preparadas
+        para ambientes modernos de nube.
+
+    </p>
+
+
+</section>
+<!-- ====================== -->
+<!-- EJEMPLOS REALES SEMANA 9 -->
+<!-- ====================== -->
+
+
+<section class="card">
+
+    <h2>🌎 Ejemplos Reales de Arquitectura Cloud-Native</h2>
+
+
+    <p>
+
+        Las arquitecturas Cloud-Native son utilizadas actualmente por grandes
+        empresas tecnológicas para construir aplicaciones escalables,
+        disponibles y capaces de responder a millones de usuarios.
+
+    </p>
+
+
+</section>
+
+
+
+<section class="card">
+
+    <h2>🌎 Ejemplo Real 1: Netflix</h2>
+
+
+    <p>
+
+        Netflix utiliza una arquitectura basada en la nube para ofrecer
+        contenido de video a millones de usuarios alrededor del mundo.
+
+    </p>
+
+
+    <ul>
+
+        <li>
+            Utiliza microservicios independientes.
+        </li>
+
+
+        <li>
+            Cada servicio puede escalar según la demanda.
+        </li>
+
+
+        <li>
+            Utiliza contenedores para ejecutar componentes del sistema.
+        </li>
+
+
+        <li>
+            Implementa monitoreo y recuperación automática ante fallos.
+        </li>
+
+
+    </ul>
+
+
+    <p>
+
+        Gracias a la arquitectura Cloud-Native, Netflix puede aumentar
+        recursos automáticamente cuando existe mayor cantidad de usuarios.
+
+    </p>
+
+
+</section>
+
+
+
+<section class="card">
+
+    <h2>🌎 Ejemplo Real 2: Amazon</h2>
+
+
+    <p>
+
+        Amazon utiliza servicios Cloud-Native para manejar su plataforma
+        de comercio electrónico y millones de operaciones diarias.
+
+    </p>
+
+
+    <ul>
+
+        <li>
+            Separación del sistema mediante microservicios.
+        </li>
+
+
+        <li>
+            Escalamiento automático en temporadas de alta demanda.
+        </li>
+
+
+        <li>
+            Uso de contenedores y servicios administrados en la nube.
+        </li>
+
+
+        <li>
+            Implementación continua de nuevas funcionalidades.
+        </li>
+
+
+    </ul>
+
+
+</section>
+
+
+
+<section class="card">
+
+    <h2>🌎 Ejemplo Real 3: Spotify</h2>
+
+
+    <p>
+
+        Spotify utiliza servicios independientes para administrar usuarios,
+        canciones, recomendaciones y reproducción de música.
+
+    </p>
+
+
+    <ul>
+
+        <li>
+            Microservicios separados por funcionalidades.
+        </li>
+
+
+        <li>
+            Despliegues independientes.
+        </li>
+
+
+        <li>
+            Sistemas preparados para millones de conexiones simultáneas.
+        </li>
+
+
+    </ul>
+
+
+</section>
+
+
+
+<section class="card">
+
+    <h2>📦 Tres Ventajas de los Contenedores</h2>
+
+
+    <table class="tabla">
+
+
+        <tr>
+
+            <th>
+                Ventaja
+            </th>
+
+
+            <th>
+                Descripción
+            </th>
+
+        </tr>
+
+
+        <tr>
+
+            <td>
+                Portabilidad
+            </td>
+
+
+            <td>
+                Una aplicación puede ejecutarse en diferentes ambientes sin
+                modificar su configuración.
+            </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>
+                Bajo consumo de recursos
+            </td>
+
+
+            <td>
+                Utilizan menos memoria y almacenamiento que una máquina virtual.
+            </td>
+
+        </tr>
+
+
+        <tr>
+
+            <td>
+                Rapidez de despliegue
+            </td>
+
+
+            <td>
+                Los contenedores pueden iniciarse en segundos permitiendo
+                entregas rápidas.
+            </td>
+
+        </tr>
+
+
+    </table>
+
+
+</section>
+
+
+
+<section class="card">
+
+    <h2>🔗 Ejemplos de Microservicios en una Aplicación</h2>
+
+
+    <p>
+
+        Una plataforma de comercio electrónico puede dividirse en diferentes
+        microservicios independientes.
+
+    </p>
+
+
+    <table class="tabla">
+
+
+        <tr>
+
+            <th>
+                Microservicio
+            </th>
+
+
+            <th>
+                Función
+            </th>
+
+
+        </tr>
+
+
+        <tr>
+
+            <td>
+                Servicio de Usuarios
+            </td>
+
+
+            <td>
+                Gestiona registros, perfiles y autenticación.
+            </td>
+
+
+        </tr>
+
+
+        <tr>
+
+            <td>
+                Servicio de Pagos
+            </td>
+
+
+            <td>
+                Procesa tarjetas, transferencias y métodos de pago.
+            </td>
+
+
+        </tr>
+
+
+    </table>
+
+
+</section>
+
+
+
+<section class="card">
+
+    <h2>🌐 Consulta de un Servicio Externo en una Aplicación Cloud-Native</h2>
+
+
+    <p>
+
+        Una aplicación moderna puede comunicarse con servicios externos
+        mediante APIs para obtener información adicional.
+
+    </p>
+
+
+    <h3>Ejemplo: Aplicación bancaria</h3>
+
+
+    <p>
+
+        Una aplicación bancaria consulta una API externa de tipo de cambio
+        para convertir valores entre diferentes monedas.
+
+    </p>
+
+
+<pre>
+
+GET https://api.tipoCambio.com/USD/EUR
+
+
+Respuesta:
+
+{
+ "moneda":"EUR",
+ "valor":0.92
+}
+
+</pre>
+
+
+    <p>
+
+        El servicio externo entrega la información necesaria sin que la
+        aplicación tenga que almacenar todos los datos internamente.
+
+    </p>
+
+
+</section>
